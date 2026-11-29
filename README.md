@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-2. ℹ️ Labeled PR [#570](https://github.com/tox-dev/toml-fmt/pull/570) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-3. ℹ️ Labeled PR [#569](https://github.com/tox-dev/toml-fmt/pull/569) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-4. ℹ️ Labeled PR [#572](https://github.com/tox-dev/toml-fmt/pull/572) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-5. ℹ️ Labeled PR [#572](https://github.com/tox-dev/toml-fmt/pull/572) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-6. 💪 Opened PR [#572](https://github.com/tox-dev/toml-fmt/pull/572) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-7. ℹ️ Labeled PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-8. ℹ️ Labeled PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-9. 💪 Opened PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-10. ℹ️ Labeled PR [#570](https://github.com/tox-dev/toml-fmt/pull/570) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+
+1. ℹ️ Labeled PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#570](https://github.com/tox-dev/toml-fmt/pull/570) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#569](https://github.com/tox-dev/toml-fmt/pull/569) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#572](https://github.com/tox-dev/toml-fmt/pull/572) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#572](https://github.com/tox-dev/toml-fmt/pull/572) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. 💪 Opened PR [#572](https://github.com/tox-dev/toml-fmt/pull/572) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. 💪 Opened PR [#571](https://github.com/tox-dev/toml-fmt/pull/571) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#570](https://github.com/tox-dev/toml-fmt/pull/570) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
