@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#293](https://github.com/tox-dev/python-discovery/pull/293) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#293](https://github.com/tox-dev/python-discovery/pull/293) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#293](https://github.com/tox-dev/python-discovery/pull/293) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#292](https://github.com/tox-dev/python-discovery/pull/292) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#292](https://github.com/tox-dev/python-discovery/pull/292) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#292](https://github.com/tox-dev/python-discovery/pull/292) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#291](https://github.com/tox-dev/python-discovery/pull/291) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#291](https://github.com/tox-dev/python-discovery/pull/291) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#290](https://github.com/tox-dev/python-discovery/pull/290) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#290](https://github.com/tox-dev/python-discovery/pull/290) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-
+1. ℹ️ Labeled PR [#293](https://github.com/tox-dev/python-discovery/pull/293) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+2. ℹ️ Labeled PR [#293](https://github.com/tox-dev/python-discovery/pull/293) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+3. 💪 Opened PR [#293](https://github.com/tox-dev/python-discovery/pull/293) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+4. ℹ️ Labeled PR [#292](https://github.com/tox-dev/python-discovery/pull/292) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+5. ℹ️ Labeled PR [#292](https://github.com/tox-dev/python-discovery/pull/292) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+6. 💪 Opened PR [#292](https://github.com/tox-dev/python-discovery/pull/292) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+7. ℹ️ Labeled PR [#291](https://github.com/tox-dev/python-discovery/pull/291) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+8. 💪 Opened PR [#291](https://github.com/tox-dev/python-discovery/pull/291) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+9. ℹ️ Labeled PR [#290](https://github.com/tox-dev/python-discovery/pull/290) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+10. ℹ️ Labeled PR [#290](https://github.com/tox-dev/python-discovery/pull/290) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
