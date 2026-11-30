@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🗣 Commented on [#568](https://github.com/tox-dev/toml-fmt/issues/568#issuecomment-7266204201) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-1. ℹ️ Labeled issue [#4485](https://github.com/tox-dev/tox/issues/4485) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ❗ Opened issue [#4485](https://github.com/tox-dev/tox/issues/4485) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled issue [#4484](https://github.com/tox-dev/tox/issues/4484) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ❗ Opened issue [#4484](https://github.com/tox-dev/tox/issues/4484) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#569](https://github.com/tox-dev/toml-fmt/pull/569) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-1. 🎉 Merged PR [#570](https://github.com/tox-dev/toml-fmt/pull/570) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-1. 🗣 Commented on [#2557](https://github.com/microsoft/markitdown/pull/2557#issuecomment-7265900908) in
-   [microsoft/markitdown](https://github.com/microsoft/markitdown)
-1. 🗣 Commented on [#2320](https://github.com/jupyter/nbconvert/pull/2320#issuecomment-7265888032) in
-   [jupyter/nbconvert](https://github.com/jupyter/nbconvert)
-1. 🔒 Closed issue [#568](https://github.com/tox-dev/toml-fmt/issues/568) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-
+1. ℹ️ Labeled PR [#4515](https://github.com/tox-dev/tox/pull/4515) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. ℹ️ Labeled PR [#4515](https://github.com/tox-dev/tox/pull/4515) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. ℹ️ Labeled PR [#4515](https://github.com/tox-dev/tox/pull/4515) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#4515](https://github.com/tox-dev/tox/pull/4515) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. 💪 Opened PR [#4515](https://github.com/tox-dev/tox/pull/4515) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. ℹ️ Labeled PR [#4514](https://github.com/tox-dev/tox/pull/4514) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#4514](https://github.com/tox-dev/tox/pull/4514) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Labeled PR [#4514](https://github.com/tox-dev/tox/pull/4514) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#4514](https://github.com/tox-dev/tox/pull/4514) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. 💪 Opened PR [#4514](https://github.com/tox-dev/tox/pull/4514) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
