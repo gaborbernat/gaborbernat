@@ -37,19 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#2320](https://github.com/jupyter/nbconvert/pull/2320) in
-   [jupyter/nbconvert](https://github.com/jupyter/nbconvert)
-1. ℹ️ Labeled PR [#4487](https://github.com/tox-dev/tox/pull/4487) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4486](https://github.com/tox-dev/tox/pull/4486) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4526](https://github.com/tox-dev/tox/pull/4526) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4526](https://github.com/tox-dev/tox/pull/4526) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 💪 Opened PR [#4526](https://github.com/tox-dev/tox/pull/4526) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4482](https://github.com/tox-dev/tox/pull/4482) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4481](https://github.com/tox-dev/tox/pull/4481) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4525](https://github.com/tox-dev/tox/pull/4525) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4525](https://github.com/tox-dev/tox/pull/4525) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. 🎉 Merged PR [#4503](https://github.com/tox-dev/tox/pull/4503) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. 🎉 Merged PR [#4498](https://github.com/tox-dev/tox/pull/4498) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. 🎉 Merged PR [#4497](https://github.com/tox-dev/tox/pull/4497) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. 🎉 Merged PR [#4496](https://github.com/tox-dev/tox/pull/4496) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. 🎉 Merged PR [#286](https://github.com/tox-dev/python-discovery/pull/286) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+6. 🎉 Merged PR [#287](https://github.com/tox-dev/python-discovery/pull/287) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+7. 🔒 Closed issue [#283](https://github.com/tox-dev/python-discovery/issues/283) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+8. 🎉 Merged PR [#288](https://github.com/tox-dev/python-discovery/pull/288) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+9. 🔒 Closed issue [#284](https://github.com/tox-dev/python-discovery/issues/284) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+10. 🎉 Merged PR [#289](https://github.com/tox-dev/python-discovery/pull/289) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
