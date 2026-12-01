@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#935](https://github.com/tox-dev/pipdeptree/pull/935) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#935](https://github.com/tox-dev/pipdeptree/pull/935) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled issue [#934](https://github.com/tox-dev/pipdeptree/issues/934) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ❗ Opened issue [#934](https://github.com/tox-dev/pipdeptree/issues/934) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#933](https://github.com/tox-dev/pipdeptree/pull/933) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#933](https://github.com/tox-dev/pipdeptree/pull/933) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#933](https://github.com/tox-dev/pipdeptree/pull/933) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#932](https://github.com/tox-dev/pipdeptree/pull/932) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#932](https://github.com/tox-dev/pipdeptree/pull/932) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#932](https://github.com/tox-dev/pipdeptree/pull/932) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-
+1. ℹ️ Labeled PR [#576](https://github.com/tox-dev/toml-fmt/pull/576) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+2. ℹ️ Labeled PR [#576](https://github.com/tox-dev/toml-fmt/pull/576) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+3. ℹ️ Labeled PR [#576](https://github.com/tox-dev/toml-fmt/pull/576) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+4. 💪 Opened PR [#576](https://github.com/tox-dev/toml-fmt/pull/576) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+5. ℹ️ Labeled issue [#938](https://github.com/tox-dev/pipdeptree/issues/938) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+6. ❗ Opened issue [#938](https://github.com/tox-dev/pipdeptree/issues/938) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+7. ℹ️ Labeled PR [#937](https://github.com/tox-dev/pipdeptree/pull/937) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+8. 💪 Opened PR [#937](https://github.com/tox-dev/pipdeptree/pull/937) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+9. ℹ️ Labeled issue [#936](https://github.com/tox-dev/pipdeptree/issues/936) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+10. ❗ Opened issue [#936](https://github.com/tox-dev/pipdeptree/issues/936) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
