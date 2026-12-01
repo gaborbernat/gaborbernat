@@ -37,16 +37,12 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-
+1. ℹ️ Labeled PR [#921](https://github.com/tox-dev/pipdeptree/pull/921) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+2. ℹ️ Labeled PR [#921](https://github.com/tox-dev/pipdeptree/pull/921) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+3. 💪 Opened PR [#921](https://github.com/tox-dev/pipdeptree/pull/921) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+4. ❌ Closed PR [#4539](https://github.com/tox-dev/tox/pull/4539) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. 🔒 Closed issue [#573](https://github.com/tox-dev/toml-fmt/issues/573) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+6. 🎉 Merged PR [#574](https://github.com/tox-dev/toml-fmt/pull/574) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
