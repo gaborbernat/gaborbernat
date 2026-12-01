@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-2. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-3. 💪 Opened PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-4. ℹ️ Labeled PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-5. 💪 Opened PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-6. ℹ️ Labeled PR [#1144](https://github.com/tox-dev/filelock/pull/1144) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. ℹ️ Labeled PR [#1144](https://github.com/tox-dev/filelock/pull/1144) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. 💪 Opened PR [#1144](https://github.com/tox-dev/filelock/pull/1144) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-9. ℹ️ Labeled PR [#574](https://github.com/tox-dev/toml-fmt/pull/574) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-10. ℹ️ Labeled PR [#574](https://github.com/tox-dev/toml-fmt/pull/574) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+
+1. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 💪 Opened PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 💪 Opened PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#1144](https://github.com/tox-dev/filelock/pull/1144) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1144](https://github.com/tox-dev/filelock/pull/1144) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1144](https://github.com/tox-dev/filelock/pull/1144) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#574](https://github.com/tox-dev/toml-fmt/pull/574) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#574](https://github.com/tox-dev/toml-fmt/pull/574) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
