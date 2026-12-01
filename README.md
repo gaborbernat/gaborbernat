@@ -37,16 +37,18 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled issue [#2599](https://github.com/pypa/pipx/issues/2599) in [pypa/pipx](https://github.com/pypa/pipx)
-2. ❗ Opened issue [#2599](https://github.com/pypa/pipx/issues/2599) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ℹ️ Labeled issue [#2598](https://github.com/pypa/pipx/issues/2598) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ❗ Opened issue [#2598](https://github.com/pypa/pipx/issues/2598) in [pypa/pipx](https://github.com/pypa/pipx)
-5. ℹ️ Labeled issue [#2597](https://github.com/pypa/pipx/issues/2597) in [pypa/pipx](https://github.com/pypa/pipx)
-6. ❗ Opened issue [#2597](https://github.com/pypa/pipx/issues/2597) in [pypa/pipx](https://github.com/pypa/pipx)
-7. ℹ️ Labeled issue [#2596](https://github.com/pypa/pipx/issues/2596) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ❗ Opened issue [#2596](https://github.com/pypa/pipx/issues/2596) in [pypa/pipx](https://github.com/pypa/pipx)
-9. ℹ️ Labeled issue [#2595](https://github.com/pypa/pipx/issues/2595) in [pypa/pipx](https://github.com/pypa/pipx)
-10. ❗ Opened issue [#2595](https://github.com/pypa/pipx/issues/2595) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❗ Opened issue [#2599](https://github.com/pypa/pipx/issues/2599) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled issue [#2598](https://github.com/pypa/pipx/issues/2598) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❗ Opened issue [#2598](https://github.com/pypa/pipx/issues/2598) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled issue [#2597](https://github.com/pypa/pipx/issues/2597) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❗ Opened issue [#2597](https://github.com/pypa/pipx/issues/2597) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled issue [#2596](https://github.com/pypa/pipx/issues/2596) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❗ Opened issue [#2596](https://github.com/pypa/pipx/issues/2596) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled issue [#2595](https://github.com/pypa/pipx/issues/2595) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❗ Opened issue [#2595](https://github.com/pypa/pipx/issues/2595) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
