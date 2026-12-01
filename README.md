@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1146](https://github.com/tox-dev/filelock/pull/1146) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-2. ℹ️ Labeled PR [#926](https://github.com/tox-dev/pipdeptree/pull/926) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-3. ℹ️ Labeled PR [#926](https://github.com/tox-dev/pipdeptree/pull/926) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-4. 💪 Opened PR [#926](https://github.com/tox-dev/pipdeptree/pull/926) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-5. ℹ️ Labeled PR [#925](https://github.com/tox-dev/pipdeptree/pull/925) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-6. ℹ️ Labeled PR [#925](https://github.com/tox-dev/pipdeptree/pull/925) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-7. 💪 Opened PR [#925](https://github.com/tox-dev/pipdeptree/pull/925) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-8. ℹ️ Labeled PR [#924](https://github.com/tox-dev/pipdeptree/pull/924) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-9. ℹ️ Labeled PR [#924](https://github.com/tox-dev/pipdeptree/pull/924) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-10. 💪 Opened PR [#924](https://github.com/tox-dev/pipdeptree/pull/924) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+
+1. 🎉 Merged PR [#1146](https://github.com/tox-dev/filelock/pull/1146) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#926](https://github.com/tox-dev/pipdeptree/pull/926) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#926](https://github.com/tox-dev/pipdeptree/pull/926) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 💪 Opened PR [#926](https://github.com/tox-dev/pipdeptree/pull/926) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#925](https://github.com/tox-dev/pipdeptree/pull/925) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#925](https://github.com/tox-dev/pipdeptree/pull/925) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 💪 Opened PR [#925](https://github.com/tox-dev/pipdeptree/pull/925) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#924](https://github.com/tox-dev/pipdeptree/pull/924) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#924](https://github.com/tox-dev/pipdeptree/pull/924) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 💪 Opened PR [#924](https://github.com/tox-dev/pipdeptree/pull/924) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
