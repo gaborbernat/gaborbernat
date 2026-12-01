@@ -37,22 +37,13 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-
+1. 🎉 Merged PR [#3782](https://github.com/pypa/virtualenv/pull/3782) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. ℹ️ Labeled PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. ℹ️ Labeled PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+4. 💪 Opened PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+5. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+6. ℹ️ Labeled PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+7. 💪 Opened PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
