@@ -37,16 +37,18 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ❌ Closed PR [#2602](https://github.com/pypa/pipx/pull/2602) in [pypa/pipx](https://github.com/pypa/pipx)
-2. ❌ Closed PR [#2605](https://github.com/pypa/pipx/pull/2605) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ❌ Closed PR [#2603](https://github.com/pypa/pipx/pull/2603) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ❌ Closed PR [#2607](https://github.com/pypa/pipx/pull/2607) in [pypa/pipx](https://github.com/pypa/pipx)
-5. ❌ Closed PR [#2608](https://github.com/pypa/pipx/pull/2608) in [pypa/pipx](https://github.com/pypa/pipx)
-6. ❌ Closed PR [#2611](https://github.com/pypa/pipx/pull/2611) in [pypa/pipx](https://github.com/pypa/pipx)
-7. ❌ Closed PR [#2614](https://github.com/pypa/pipx/pull/2614) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ❌ Closed PR [#2615](https://github.com/pypa/pipx/pull/2615) in [pypa/pipx](https://github.com/pypa/pipx)
-9. ❌ Closed PR [#2617](https://github.com/pypa/pipx/pull/2617) in [pypa/pipx](https://github.com/pypa/pipx)
-10. ❌ Closed PR [#2618](https://github.com/pypa/pipx/pull/2618) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2605](https://github.com/pypa/pipx/pull/2605) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2603](https://github.com/pypa/pipx/pull/2603) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2607](https://github.com/pypa/pipx/pull/2607) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2608](https://github.com/pypa/pipx/pull/2608) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2611](https://github.com/pypa/pipx/pull/2611) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2614](https://github.com/pypa/pipx/pull/2614) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2615](https://github.com/pypa/pipx/pull/2615) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2617](https://github.com/pypa/pipx/pull/2617) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2618](https://github.com/pypa/pipx/pull/2618) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
