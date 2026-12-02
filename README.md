@@ -37,11 +37,18 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#941](https://github.com/tox-dev/pipdeptree/pull/941) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-2. ℹ️ Labeled PR [#941](https://github.com/tox-dev/pipdeptree/pull/941) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-3. 💪 Opened PR [#941](https://github.com/tox-dev/pipdeptree/pull/941) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-4. 🎉 Merged PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-5. 🎉 Merged PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+
+1. ℹ️ Labeled PR [#941](https://github.com/tox-dev/pipdeptree/pull/941) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#941](https://github.com/tox-dev/pipdeptree/pull/941) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 💪 Opened PR [#941](https://github.com/tox-dev/pipdeptree/pull/941) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#3783](https://github.com/pypa/virtualenv/pull/3783) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#3784](https://github.com/pypa/virtualenv/pull/3784) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
