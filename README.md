@@ -37,16 +37,21 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#2666](https://github.com/pypa/pipx/pull/2666) in [pypa/pipx](https://github.com/pypa/pipx)
-2. ℹ️ Labeled PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
-3. 💪 Opened PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ℹ️ Labeled issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
-5. ❗ Opened issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
-6. ℹ️ Labeled PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-7. 💪 Opened PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-8. ℹ️ Labeled PR [#1156](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1156) in [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-9. ℹ️ Labeled issue [#2585](https://github.com/pypa/pipx/issues/2585) in [pypa/pipx](https://github.com/pypa/pipx)
-10. 🔒 Closed issue [#2585](https://github.com/pypa/pipx/issues/2585) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❗ Opened issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. 💪 Opened PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. ℹ️ Labeled PR [#1156](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1156) in
+   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
+1. ℹ️ Labeled issue [#2585](https://github.com/pypa/pipx/issues/2585) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2585](https://github.com/pypa/pipx/issues/2585) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
