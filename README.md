@@ -37,21 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2666](https://github.com/pypa/pipx/pull/2666) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ❗ Opened issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in
-   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-1. 💪 Opened PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in
-   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-1. ℹ️ Labeled PR [#1156](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1156) in
-   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-1. ℹ️ Labeled issue [#2585](https://github.com/pypa/pipx/issues/2585) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2585](https://github.com/pypa/pipx/issues/2585) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. 🔒 Closed issue [#369](https://github.com/pytest-dev/pytest-env/issues/369) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+2. 🎉 Merged PR [#370](https://github.com/pytest-dev/pytest-env/pull/370) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+3. ℹ️ Labeled PR [#2668](https://github.com/pypa/pipx/pull/2668) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 🔒 Closed issue [#4544](https://github.com/tox-dev/tox/issues/4544) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. 🔒 Closed issue [#2655](https://github.com/pypa/pipx/issues/2655) in [pypa/pipx](https://github.com/pypa/pipx)
+6. ℹ️ Labeled PR [#2666](https://github.com/pypa/pipx/pull/2666) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
+8. 💪 Opened PR [#2665](https://github.com/pypa/pipx/pull/2665) in [pypa/pipx](https://github.com/pypa/pipx)
+9. ℹ️ Labeled issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
+10. ❗ Opened issue [#2664](https://github.com/pypa/pipx/issues/2664) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
