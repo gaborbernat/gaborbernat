@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#759](https://github.com/tox-dev/platformdirs/pull/759) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ℹ️ Labeled PR [#757](https://github.com/tox-dev/platformdirs/pull/757) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ❌ Closed PR [#1143](https://github.com/tox-dev/filelock/pull/1143) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🗣 Commented on [#1143](https://github.com/tox-dev/filelock/pull/1143#issuecomment-7401789562) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#756](https://github.com/tox-dev/platformdirs/pull/756) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ℹ️ Labeled PR [#4551](https://github.com/tox-dev/tox/pull/4551) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ❌ Closed PR [#4545](https://github.com/tox-dev/tox/pull/4545) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🗣 Commented on [#4545](https://github.com/tox-dev/tox/pull/4545#issuecomment-7401660289) in
-   [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4550](https://github.com/tox-dev/tox/pull/4550) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4549](https://github.com/tox-dev/tox/pull/4549) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#3778](https://github.com/pypa/virtualenv/pull/3778) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. ℹ️ Labeled PR [#457](https://github.com/tox-dev/tox-uv/pull/457) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+3. ℹ️ Labeled PR [#322](https://github.com/pytest-dev/pytest-print/pull/322) in [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
+4. ℹ️ Labeled PR [#296](https://github.com/tox-dev/python-discovery/pull/296) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+5. ❌ Closed PR [#1140](https://github.com/tox-dev/filelock/pull/1140) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. 🗣 Commented on [#1140](https://github.com/tox-dev/filelock/pull/1140#issuecomment-7402078274) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+7. ℹ️ Labeled PR [#1139](https://github.com/tox-dev/filelock/pull/1139) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+8. ℹ️ Labeled PR [#1147](https://github.com/tox-dev/filelock/pull/1147) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. ℹ️ Labeled PR [#759](https://github.com/tox-dev/platformdirs/pull/759) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+10. ℹ️ Labeled PR [#757](https://github.com/tox-dev/platformdirs/pull/757) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
