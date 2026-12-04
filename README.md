@@ -37,23 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🔒 Closed issue [#1151](https://github.com/tox-dev/filelock/issues/1151) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#1152](https://github.com/tox-dev/filelock/pull/1152) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#2669](https://github.com/pypa/pipx/pull/2669) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2669](https://github.com/pypa/pipx/pull/2669) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#6](https://github.com/lundberg/pytest-httpx2/pull/6) in
-   [lundberg/pytest-httpx2](https://github.com/lundberg/pytest-httpx2)
-1. 🔒 Closed issue [#2546](https://github.com/pypa/pipx/issues/2546) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2552](https://github.com/pypa/pipx/issues/2552) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#1152](https://github.com/tox-dev/filelock/pull/1152) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1152](https://github.com/tox-dev/filelock/pull/1152) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#4555](https://github.com/tox-dev/tox/pull/4555) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
+2. 💪 Opened PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
+3. 🔒 Closed issue [#1151](https://github.com/tox-dev/filelock/issues/1151) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+4. 🎉 Merged PR [#1152](https://github.com/tox-dev/filelock/pull/1152) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+5. ℹ️ Labeled PR [#2669](https://github.com/pypa/pipx/pull/2669) in [pypa/pipx](https://github.com/pypa/pipx)
+6. 💪 Opened PR [#2669](https://github.com/pypa/pipx/pull/2669) in [pypa/pipx](https://github.com/pypa/pipx)
+7. 💪 Opened PR [#6](https://github.com/lundberg/pytest-httpx2/pull/6) in [lundberg/pytest-httpx2](https://github.com/lundberg/pytest-httpx2)
+8. 🔒 Closed issue [#2546](https://github.com/pypa/pipx/issues/2546) in [pypa/pipx](https://github.com/pypa/pipx)
+9. 🔒 Closed issue [#2552](https://github.com/pypa/pipx/issues/2552) in [pypa/pipx](https://github.com/pypa/pipx)
+10. ℹ️ Labeled PR [#1152](https://github.com/tox-dev/filelock/pull/1152) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
