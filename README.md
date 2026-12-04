@@ -37,16 +37,19 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#2673](https://github.com/pypa/pipx/pull/2673) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 💪 Opened PR [#2673](https://github.com/pypa/pipx/pull/2673) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ℹ️ Labeled PR [#2672](https://github.com/pypa/pipx/pull/2672) in [pypa/pipx](https://github.com/pypa/pipx)
-4. 💪 Opened PR [#2672](https://github.com/pypa/pipx/pull/2672) in [pypa/pipx](https://github.com/pypa/pipx)
-5. ℹ️ Labeled PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
-6. ℹ️ Labeled PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
-7. 💪 Opened PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ℹ️ Labeled PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
-9. 💪 Opened PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
-10. 🔒 Closed issue [#1151](https://github.com/tox-dev/filelock/issues/1151) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#2673](https://github.com/pypa/pipx/pull/2673) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2672](https://github.com/pypa/pipx/pull/2672) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2672](https://github.com/pypa/pipx/pull/2672) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#1151](https://github.com/tox-dev/filelock/issues/1151) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
