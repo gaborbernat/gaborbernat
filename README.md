@@ -37,16 +37,18 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🔒 Closed issue [#2580](https://github.com/pypa/pipx/issues/2580) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🔒 Closed issue [#2533](https://github.com/pypa/pipx/issues/2533) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ℹ️ Labeled PR [#2653](https://github.com/pypa/pipx/pull/2653) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ℹ️ Labeled PR [#2653](https://github.com/pypa/pipx/pull/2653) in [pypa/pipx](https://github.com/pypa/pipx)
-5. 🔒 Closed issue [#2586](https://github.com/pypa/pipx/issues/2586) in [pypa/pipx](https://github.com/pypa/pipx)
-6. 🔒 Closed issue [#2518](https://github.com/pypa/pipx/issues/2518) in [pypa/pipx](https://github.com/pypa/pipx)
-7. 🔒 Closed issue [#2597](https://github.com/pypa/pipx/issues/2597) in [pypa/pipx](https://github.com/pypa/pipx)
-8. 🔒 Closed issue [#2564](https://github.com/pypa/pipx/issues/2564) in [pypa/pipx](https://github.com/pypa/pipx)
-9. 🔒 Closed issue [#2577](https://github.com/pypa/pipx/issues/2577) in [pypa/pipx](https://github.com/pypa/pipx)
-10. 🔒 Closed issue [#2565](https://github.com/pypa/pipx/issues/2565) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2533](https://github.com/pypa/pipx/issues/2533) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2653](https://github.com/pypa/pipx/pull/2653) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2653](https://github.com/pypa/pipx/pull/2653) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2586](https://github.com/pypa/pipx/issues/2586) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2518](https://github.com/pypa/pipx/issues/2518) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2597](https://github.com/pypa/pipx/issues/2597) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2564](https://github.com/pypa/pipx/issues/2564) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2577](https://github.com/pypa/pipx/issues/2577) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2565](https://github.com/pypa/pipx/issues/2565) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
