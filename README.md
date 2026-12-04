@@ -37,16 +37,20 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#2686](https://github.com/pypa/pipx/pull/2686) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 💪 Opened PR [#2686](https://github.com/pypa/pipx/pull/2686) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ℹ️ Labeled PR [#2685](https://github.com/pypa/pipx/pull/2685) in [pypa/pipx](https://github.com/pypa/pipx)
-4. 💪 Opened PR [#2685](https://github.com/pypa/pipx/pull/2685) in [pypa/pipx](https://github.com/pypa/pipx)
-5. ℹ️ Labeled PR [#2684](https://github.com/pypa/pipx/pull/2684) in [pypa/pipx](https://github.com/pypa/pipx)
-6. 💪 Opened PR [#2684](https://github.com/pypa/pipx/pull/2684) in [pypa/pipx](https://github.com/pypa/pipx)
-7. ℹ️ Labeled PR [#201](https://github.com/gaborbernat/simplint/pull/201) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-8. 💪 Opened PR [#201](https://github.com/gaborbernat/simplint/pull/201) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-9. ℹ️ Labeled PR [#2683](https://github.com/pypa/pipx/pull/2683) in [pypa/pipx](https://github.com/pypa/pipx)
-10. 💪 Opened PR [#2683](https://github.com/pypa/pipx/pull/2683) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2686](https://github.com/pypa/pipx/pull/2686) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2685](https://github.com/pypa/pipx/pull/2685) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2685](https://github.com/pypa/pipx/pull/2685) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2684](https://github.com/pypa/pipx/pull/2684) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2684](https://github.com/pypa/pipx/pull/2684) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#201](https://github.com/gaborbernat/simplint/pull/201) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. 💪 Opened PR [#201](https://github.com/gaborbernat/simplint/pull/201) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Labeled PR [#2683](https://github.com/pypa/pipx/pull/2683) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2683](https://github.com/pypa/pipx/pull/2683) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
