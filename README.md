@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#4553](https://github.com/tox-dev/tox/pull/4553) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. ℹ️ Labeled PR [#3786](https://github.com/pypa/virtualenv/pull/3786) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-3. 🗣 Commented on [#3777](https://github.com/pypa/virtualenv/pull/3777#issuecomment-7404453802) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-4. ❌ Closed PR [#3777](https://github.com/pypa/virtualenv/pull/3777) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-5. 🗣 Commented on [#3779](https://github.com/pypa/virtualenv/pull/3779#issuecomment-7404447329) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-6. ❌ Closed PR [#3779](https://github.com/pypa/virtualenv/pull/3779) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-7. ❌ Closed PR [#368](https://github.com/pytest-dev/pytest-env/pull/368) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-8. 🗣 Commented on [#368](https://github.com/pytest-dev/pytest-env/pull/368#issuecomment-7404446452) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-9. ℹ️ Labeled PR [#3778](https://github.com/pypa/virtualenv/pull/3778) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-10. ℹ️ Labeled PR [#457](https://github.com/tox-dev/tox-uv/pull/457) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#3786](https://github.com/pypa/virtualenv/pull/3786) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🗣 Commented on [#3777](https://github.com/pypa/virtualenv/pull/3777#issuecomment-7404453802) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ❌ Closed PR [#3777](https://github.com/pypa/virtualenv/pull/3777) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🗣 Commented on [#3779](https://github.com/pypa/virtualenv/pull/3779#issuecomment-7404447329) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ❌ Closed PR [#3779](https://github.com/pypa/virtualenv/pull/3779) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ❌ Closed PR [#368](https://github.com/pytest-dev/pytest-env/pull/368) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. 🗣 Commented on [#368](https://github.com/pytest-dev/pytest-env/pull/368#issuecomment-7404446452) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. ℹ️ Labeled PR [#3778](https://github.com/pypa/virtualenv/pull/3778) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#457](https://github.com/tox-dev/tox-uv/pull/457) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
