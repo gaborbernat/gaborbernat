@@ -37,19 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2673](https://github.com/pypa/pipx/pull/2673) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2673](https://github.com/pypa/pipx/pull/2673) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2672](https://github.com/pypa/pipx/pull/2672) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2672](https://github.com/pypa/pipx/pull/2672) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2671](https://github.com/pypa/pipx/pull/2671) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2670](https://github.com/pypa/pipx/pull/2670) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#1151](https://github.com/tox-dev/filelock/issues/1151) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. ℹ️ Labeled PR [#2677](https://github.com/pypa/pipx/pull/2677) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#2677](https://github.com/pypa/pipx/pull/2677) in [pypa/pipx](https://github.com/pypa/pipx)
+3. 💪 Opened PR [#2677](https://github.com/pypa/pipx/pull/2677) in [pypa/pipx](https://github.com/pypa/pipx)
+4. ℹ️ Labeled PR [#2676](https://github.com/pypa/pipx/pull/2676) in [pypa/pipx](https://github.com/pypa/pipx)
+5. ℹ️ Labeled PR [#2676](https://github.com/pypa/pipx/pull/2676) in [pypa/pipx](https://github.com/pypa/pipx)
+6. 💪 Opened PR [#2676](https://github.com/pypa/pipx/pull/2676) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#2675](https://github.com/pypa/pipx/pull/2675) in [pypa/pipx](https://github.com/pypa/pipx)
+8. 💪 Opened PR [#2675](https://github.com/pypa/pipx/pull/2675) in [pypa/pipx](https://github.com/pypa/pipx)
+9. ℹ️ Labeled PR [#2674](https://github.com/pypa/pipx/pull/2674) in [pypa/pipx](https://github.com/pypa/pipx)
+10. 💪 Opened PR [#2674](https://github.com/pypa/pipx/pull/2674) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
