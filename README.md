@@ -37,18 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2685](https://github.com/pypa/pipx/pull/2685) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2689](https://github.com/pypa/pipx/pull/2689) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#2694](https://github.com/pypa/pipx/pull/2694) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#2695](https://github.com/pypa/pipx/pull/2695) in [pypa/pipx](https://github.com/pypa/pipx)
+3. ℹ️ Labeled PR [#2695](https://github.com/pypa/pipx/pull/2695) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 💪 Opened PR [#2695](https://github.com/pypa/pipx/pull/2695) in [pypa/pipx](https://github.com/pypa/pipx)
+5. ℹ️ Labeled PR [#2693](https://github.com/pypa/pipx/pull/2693) in [pypa/pipx](https://github.com/pypa/pipx)
+6. 💪 Opened PR [#2693](https://github.com/pypa/pipx/pull/2693) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#2692](https://github.com/pypa/pipx/pull/2692) in [pypa/pipx](https://github.com/pypa/pipx)
+8. 💪 Opened PR [#2692](https://github.com/pypa/pipx/pull/2692) in [pypa/pipx](https://github.com/pypa/pipx)
+9. ℹ️ Labeled PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
+10. ℹ️ Labeled PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
