@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#4558](https://github.com/tox-dev/tox/pull/4558) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4557](https://github.com/tox-dev/tox/pull/4557) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#1155](https://github.com/tox-dev/filelock/pull/1155) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🎉 Merged PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1153](https://github.com/tox-dev/filelock/pull/1153) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#2706](https://github.com/pypa/pipx/pull/2706) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#763](https://github.com/tox-dev/platformdirs/pull/763) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-
+1. ℹ️ Labeled PR [#202](https://github.com/gaborbernat/simplint/pull/202) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+2. 💪 Opened PR [#202](https://github.com/gaborbernat/simplint/pull/202) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+3. ℹ️ Labeled PR [#4558](https://github.com/tox-dev/tox/pull/4558) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#4557](https://github.com/tox-dev/tox/pull/4557) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. ℹ️ Labeled PR [#1155](https://github.com/tox-dev/filelock/pull/1155) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. 🎉 Merged PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+7. 🎉 Merged PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+8. ℹ️ Labeled PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. 💪 Opened PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. ℹ️ Labeled PR [#1153](https://github.com/tox-dev/filelock/pull/1153) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
