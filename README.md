@@ -37,21 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🔒 Closed issue [#2581](https://github.com/pypa/pipx/issues/2581) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2557](https://github.com/pypa/pipx/issues/2557) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2548](https://github.com/pypa/pipx/issues/2548) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4560](https://github.com/tox-dev/tox/pull/4560) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#3793](https://github.com/pypa/virtualenv/pull/3793) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#4559](https://github.com/tox-dev/tox/pull/4559) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#202](https://github.com/gaborbernat/simplint/pull/202) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. 💪 Opened PR [#202](https://github.com/gaborbernat/simplint/pull/202) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. ℹ️ Labeled PR [#4558](https://github.com/tox-dev/tox/pull/4558) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#3794](https://github.com/pypa/virtualenv/pull/3794) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. 🔒 Closed issue [#2581](https://github.com/pypa/pipx/issues/2581) in [pypa/pipx](https://github.com/pypa/pipx)
+3. 🎉 Merged PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 🔒 Closed issue [#2557](https://github.com/pypa/pipx/issues/2557) in [pypa/pipx](https://github.com/pypa/pipx)
+5. 🔒 Closed issue [#2548](https://github.com/pypa/pipx/issues/2548) in [pypa/pipx](https://github.com/pypa/pipx)
+6. ℹ️ Labeled PR [#4560](https://github.com/tox-dev/tox/pull/4560) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#3793](https://github.com/pypa/virtualenv/pull/3793) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+8. ℹ️ Labeled PR [#4559](https://github.com/tox-dev/tox/pull/4559) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#202](https://github.com/gaborbernat/simplint/pull/202) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+10. 💪 Opened PR [#202](https://github.com/gaborbernat/simplint/pull/202) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
