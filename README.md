@@ -37,23 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🔒 Closed issue [#2589](https://github.com/pypa/pipx/issues/2589) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2683](https://github.com/pypa/pipx/pull/2683) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2540](https://github.com/pypa/pipx/issues/2540) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2701](https://github.com/pypa/pipx/pull/2701) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2695](https://github.com/pypa/pipx/pull/2695) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
+3. 💪 Opened PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 🎉 Merged PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+5. ℹ️ Labeled PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+6. 💪 Opened PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+7. ℹ️ Labeled PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+8. ℹ️ Labeled PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+9. 💪 Opened PR [#3789](https://github.com/pypa/virtualenv/pull/3789) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+10. 🔒 Closed issue [#2589](https://github.com/pypa/pipx/issues/2589) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
