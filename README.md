@@ -37,16 +37,18 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#2685](https://github.com/pypa/pipx/pull/2685) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🔒 Closed issue [#2573](https://github.com/pypa/pipx/issues/2573) in [pypa/pipx](https://github.com/pypa/pipx)
-3. 🎉 Merged PR [#2680](https://github.com/pypa/pipx/pull/2680) in [pypa/pipx](https://github.com/pypa/pipx)
-4. 🎉 Merged PR [#2687](https://github.com/pypa/pipx/pull/2687) in [pypa/pipx](https://github.com/pypa/pipx)
-5. 🔒 Closed issue [#2553](https://github.com/pypa/pipx/issues/2553) in [pypa/pipx](https://github.com/pypa/pipx)
-6. 🎉 Merged PR [#2688](https://github.com/pypa/pipx/pull/2688) in [pypa/pipx](https://github.com/pypa/pipx)
-7. 🎉 Merged PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
-8. 🎉 Merged PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
-9. 🔒 Closed issue [#2575](https://github.com/pypa/pipx/issues/2575) in [pypa/pipx](https://github.com/pypa/pipx)
-10. 🎉 Merged PR [#2692](https://github.com/pypa/pipx/pull/2692) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2573](https://github.com/pypa/pipx/issues/2573) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2680](https://github.com/pypa/pipx/pull/2680) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2687](https://github.com/pypa/pipx/pull/2687) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2553](https://github.com/pypa/pipx/issues/2553) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2688](https://github.com/pypa/pipx/pull/2688) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2690](https://github.com/pypa/pipx/pull/2690) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2691](https://github.com/pypa/pipx/pull/2691) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2575](https://github.com/pypa/pipx/issues/2575) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2692](https://github.com/pypa/pipx/pull/2692) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
