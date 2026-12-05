@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#3793](https://github.com/pypa/virtualenv/pull/3793) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#4559](https://github.com/tox-dev/tox/pull/4559) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#202](https://github.com/gaborbernat/simplint/pull/202) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. 💪 Opened PR [#202](https://github.com/gaborbernat/simplint/pull/202) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. ℹ️ Labeled PR [#4558](https://github.com/tox-dev/tox/pull/4558) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4557](https://github.com/tox-dev/tox/pull/4557) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#1155](https://github.com/tox-dev/filelock/pull/1155) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🎉 Merged PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. ℹ️ Labeled PR [#4560](https://github.com/tox-dev/tox/pull/4560) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. ℹ️ Labeled PR [#3793](https://github.com/pypa/virtualenv/pull/3793) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. ℹ️ Labeled PR [#4559](https://github.com/tox-dev/tox/pull/4559) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#202](https://github.com/gaborbernat/simplint/pull/202) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+5. 💪 Opened PR [#202](https://github.com/gaborbernat/simplint/pull/202) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+6. ℹ️ Labeled PR [#4558](https://github.com/tox-dev/tox/pull/4558) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#4557](https://github.com/tox-dev/tox/pull/4557) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Labeled PR [#1155](https://github.com/tox-dev/filelock/pull/1155) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. 🎉 Merged PR [#3790](https://github.com/pypa/virtualenv/pull/3790) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+10. 🎉 Merged PR [#1154](https://github.com/tox-dev/filelock/pull/1154) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
