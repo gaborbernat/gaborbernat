@@ -37,26 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#1157](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1157) in
-   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-1. ℹ️ Labeled PR [#428](https://github.com/tox-dev/sphinx-argparse-cli/pull/428) in
-   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-1. ℹ️ Labeled PR [#387](https://github.com/tox-dev/pyproject-api/pull/387) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. ℹ️ Labeled PR [#240](https://github.com/tox-dev/pre-commit-uv/pull/240) in
-   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-1. ℹ️ Labeled PR [#239](https://github.com/tox-dev/pre-commit-uv/pull/239) in
-   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-1. ℹ️ Labeled PR [#340](https://github.com/tox-dev/devpi-process/pull/340) in
-   [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
-1. ℹ️ Labeled PR [#3795](https://github.com/pypa/virtualenv/pull/3795) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3794](https://github.com/pypa/virtualenv/pull/3794) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🔒 Closed issue [#2581](https://github.com/pypa/pipx/issues/2581) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#459](https://github.com/tox-dev/tox-uv/pull/459) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+2. ℹ️ Labeled PR [#458](https://github.com/tox-dev/tox-uv/pull/458) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+3. ℹ️ Labeled PR [#435](https://github.com/tox-dev/tox-ini-fmt/pull/435) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+4. ℹ️ Labeled PR [#434](https://github.com/tox-dev/tox-ini-fmt/pull/434) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+5. ℹ️ Labeled PR [#362](https://github.com/tox-dev/tox-gh/pull/362) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+6. ℹ️ Labeled PR [#361](https://github.com/tox-dev/tox-gh/pull/361) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+7. ℹ️ Labeled PR [#4561](https://github.com/tox-dev/tox/pull/4561) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Labeled PR [#4562](https://github.com/tox-dev/tox/pull/4562) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#4563](https://github.com/tox-dev/tox/pull/4563) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. ℹ️ Labeled PR [#1158](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1158) in [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
