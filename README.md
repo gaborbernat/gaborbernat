@@ -37,22 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#3794](https://github.com/pypa/virtualenv/pull/3794) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🔒 Closed issue [#2581](https://github.com/pypa/pipx/issues/2581) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2557](https://github.com/pypa/pipx/issues/2557) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2548](https://github.com/pypa/pipx/issues/2548) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4560](https://github.com/tox-dev/tox/pull/4560) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#3793](https://github.com/pypa/virtualenv/pull/3793) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#4559](https://github.com/tox-dev/tox/pull/4559) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#202](https://github.com/gaborbernat/simplint/pull/202) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. 💪 Opened PR [#202](https://github.com/gaborbernat/simplint/pull/202) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-
+1. ℹ️ Labeled PR [#1157](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1157) in [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
+2. ℹ️ Labeled PR [#428](https://github.com/tox-dev/sphinx-argparse-cli/pull/428) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+3. ℹ️ Labeled PR [#387](https://github.com/tox-dev/pyproject-api/pull/387) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+4. ℹ️ Labeled PR [#240](https://github.com/tox-dev/pre-commit-uv/pull/240) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+5. ℹ️ Labeled PR [#239](https://github.com/tox-dev/pre-commit-uv/pull/239) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+6. ℹ️ Labeled PR [#340](https://github.com/tox-dev/devpi-process/pull/340) in [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+7. ℹ️ Labeled PR [#3795](https://github.com/pypa/virtualenv/pull/3795) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+8. ℹ️ Labeled PR [#3794](https://github.com/pypa/virtualenv/pull/3794) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+9. 🔒 Closed issue [#2581](https://github.com/pypa/pipx/issues/2581) in [pypa/pipx](https://github.com/pypa/pipx)
+10. 🎉 Merged PR [#2705](https://github.com/pypa/pipx/pull/2705) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
