@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-2. ℹ️ Labeled PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
-3. 💪 Opened PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. ℹ️ Labeled PR [#4572](https://github.com/tox-dev/tox/pull/4572) in [tox-dev/tox](https://github.com/tox-dev/tox)
-5. ℹ️ Labeled PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-6. 💪 Opened PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-7. ℹ️ Labeled PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. 💪 Opened PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-9. 🔒 Closed issue [#1160](https://github.com/tox-dev/filelock/issues/1160) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-10. 🗣 Commented on [#1160](https://github.com/tox-dev/filelock/issues/1160#issuecomment-7487577887) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
+1. ℹ️ Labeled PR [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. ℹ️ Labeled PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 💪 Opened PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4572](https://github.com/tox-dev/tox/pull/4572) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. 💪 Opened PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. ℹ️ Labeled PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🔒 Closed issue [#1160](https://github.com/tox-dev/filelock/issues/1160) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🗣 Commented on [#1160](https://github.com/tox-dev/filelock/issues/1160#issuecomment-7487577887) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
