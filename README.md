@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-2. 💪 Opened PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-3. ℹ️ Labeled PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-4. 💪 Opened PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-5. 🔒 Closed issue [#1160](https://github.com/tox-dev/filelock/issues/1160) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-6. 🗣 Commented on [#1160](https://github.com/tox-dev/filelock/issues/1160#issuecomment-7487577887) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. ℹ️ Labeled PR [#1159](https://github.com/tox-dev/filelock/pull/1159) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. ℹ️ Labeled PR [#3792](https://github.com/pypa/virtualenv/pull/3792) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-9. 🗣 Commented on [#3787](https://github.com/pypa/virtualenv/issues/3787#issuecomment-7462597788) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-10. 🗣 Commented on [#3181](https://github.com/pypa/virtualenv/issues/3181#issuecomment-7462597712) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+
+1. ℹ️ Labeled PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. 💪 Opened PR [#241](https://github.com/tox-dev/pre-commit-uv/pull/241) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. ℹ️ Labeled PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1165](https://github.com/tox-dev/filelock/pull/1165) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🔒 Closed issue [#1160](https://github.com/tox-dev/filelock/issues/1160) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🗣 Commented on [#1160](https://github.com/tox-dev/filelock/issues/1160#issuecomment-7487577887) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1159](https://github.com/tox-dev/filelock/pull/1159) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#3792](https://github.com/pypa/virtualenv/pull/3792) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🗣 Commented on [#3787](https://github.com/pypa/virtualenv/issues/3787#issuecomment-7462597788) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🗣 Commented on [#3181](https://github.com/pypa/virtualenv/issues/3181#issuecomment-7462597712) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
