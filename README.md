@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#91](https://github.com/quotaline/quotaline/pull/91) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Unlabeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#373](https://github.com/pytest-dev/pytest-env/pull/373) in
-   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-1. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#93](https://github.com/quotaline/quotaline/pull/93) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. 💪 Opened PR [#93](https://github.com/quotaline/quotaline/pull/93) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-
+1. ℹ️ Labeled PR [#95](https://github.com/quotaline/quotaline/pull/95) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+2. 💪 Opened PR [#95](https://github.com/quotaline/quotaline/pull/95) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+3. 🎉 Merged PR [#91](https://github.com/quotaline/quotaline/pull/91) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+4. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+5. ℹ️ Unlabeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. ℹ️ Labeled PR [#373](https://github.com/pytest-dev/pytest-env/pull/373) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+7. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+8. 💪 Opened PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. ℹ️ Labeled PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+10. 💪 Opened PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
