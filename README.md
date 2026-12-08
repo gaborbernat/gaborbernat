@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#388](https://github.com/tox-dev/pyproject-api/pull/388) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. ℹ️ Labeled PR [#3797](https://github.com/pypa/virtualenv/pull/3797) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#4577](https://github.com/tox-dev/tox/pull/4577) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4577](https://github.com/tox-dev/tox/pull/4577) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ❌ Closed PR [#1167](https://github.com/tox-dev/filelock/pull/1167) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1170](https://github.com/tox-dev/filelock/pull/1170) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1170](https://github.com/tox-dev/filelock/pull/1170) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🗣 Commented on [#4572](https://github.com/tox-dev/tox/pull/4572#issuecomment-7521726414) in
-   [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#324](https://github.com/pytest-dev/pytest-print/pull/324) in
-   [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
-1. ℹ️ Labeled PR [#4580](https://github.com/tox-dev/tox/pull/4580) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#2712](https://github.com/pypa/pipx/pull/2712) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#4575](https://github.com/tox-dev/tox/pull/4575) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. 🗣 Commented on [#1167](https://github.com/tox-dev/filelock/pull/1167#issuecomment-7521782841) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+4. 🗣 Commented on [#390](https://github.com/tox-dev/pyproject-fmt/pull/390#issuecomment-7523173708) in [tox-dev/pyproject-fmt](https://github.com/tox-dev/pyproject-fmt)
+5. 🗣 Commented on [#341](https://github.com/tox-dev/devpi-process/pull/341#issuecomment-7523173101) in [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+6. ℹ️ Labeled PR [#4581](https://github.com/tox-dev/tox/pull/4581) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#4581](https://github.com/tox-dev/tox/pull/4581) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. 💪 Opened PR [#4581](https://github.com/tox-dev/tox/pull/4581) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#2717](https://github.com/pypa/pipx/pull/2717) in [pypa/pipx](https://github.com/pypa/pipx)
+10. ℹ️ Labeled PR [#2715](https://github.com/pypa/pipx/pull/2715) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
