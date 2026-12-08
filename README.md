@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#93](https://github.com/quotaline/quotaline/pull/93) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. 💪 Opened PR [#93](https://github.com/quotaline/quotaline/pull/93) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. ℹ️ Labeled PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🗣 Commented on [#2718](https://github.com/pypa/pipx/pull/2718#issuecomment-7527466490) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#209](https://github.com/gaborbernat/simplint/pull/209) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-
+1. ℹ️ Labeled PR [#373](https://github.com/pytest-dev/pytest-env/pull/373) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+2. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+3. 💪 Opened PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+4. ℹ️ Labeled PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+5. 💪 Opened PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+6. ℹ️ Labeled PR [#93](https://github.com/quotaline/quotaline/pull/93) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+7. 💪 Opened PR [#93](https://github.com/quotaline/quotaline/pull/93) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+8. ℹ️ Labeled PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+9. 💪 Opened PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+10. 🗣 Commented on [#2718](https://github.com/pypa/pipx/pull/2718#issuecomment-7527466490) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
