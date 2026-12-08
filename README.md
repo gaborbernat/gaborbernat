@@ -37,16 +37,22 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. 🎉 Merged PR [#1168](https://github.com/tox-dev/filelock/pull/1168) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-3. ℹ️ Labeled PR [#1168](https://github.com/tox-dev/filelock/pull/1168) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-4. 💪 Opened PR [#1168](https://github.com/tox-dev/filelock/pull/1168) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-5. ℹ️ Labeled PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
-6. ℹ️ Labeled PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
-7. 💪 Opened PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
-8. ℹ️ Labeled PR [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-9. ℹ️ Labeled PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
-10. 💪 Opened PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#1168](https://github.com/tox-dev/filelock/pull/1168) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1168](https://github.com/tox-dev/filelock/pull/1168) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1168](https://github.com/tox-dev/filelock/pull/1168) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 💪 Opened PR [#4576](https://github.com/tox-dev/tox/pull/4576) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. ℹ️ Labeled PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 💪 Opened PR [#4574](https://github.com/tox-dev/tox/pull/4574) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
