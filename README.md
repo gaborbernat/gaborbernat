@@ -37,27 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#93](https://github.com/quotaline/quotaline/pull/93) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. 💪 Opened PR [#93](https://github.com/quotaline/quotaline/pull/93) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. ℹ️ Labeled PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🗣 Commented on [#2718](https://github.com/pypa/pipx/pull/2718#issuecomment-7527466490) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#209](https://github.com/gaborbernat/simplint/pull/209) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. 🎉 Merged PR [#2451](https://github.com/tox-dev/peryx/pull/2451) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. ℹ️ Unlabeled PR [#1156](https://github.com/tox-dev/filelock/pull/1156) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1156](https://github.com/tox-dev/filelock/pull/1156) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1156](https://github.com/tox-dev/filelock/pull/1156) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. 💪 Opened PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+2. ℹ️ Labeled PR [#93](https://github.com/quotaline/quotaline/pull/93) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+3. 💪 Opened PR [#93](https://github.com/quotaline/quotaline/pull/93) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+4. ℹ️ Labeled PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+5. 💪 Opened PR [#3803](https://github.com/pypa/virtualenv/pull/3803) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+6. 🗣 Commented on [#2718](https://github.com/pypa/pipx/pull/2718#issuecomment-7527466490) in [pypa/pipx](https://github.com/pypa/pipx)
+7. 🎉 Merged PR [#209](https://github.com/gaborbernat/simplint/pull/209) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+8. 🎉 Merged PR [#2451](https://github.com/tox-dev/peryx/pull/2451) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+9. ℹ️ Unlabeled PR [#1156](https://github.com/tox-dev/filelock/pull/1156) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. ℹ️ Labeled PR [#1156](https://github.com/tox-dev/filelock/pull/1156) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
