@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#89](https://github.com/tox-dev/github-workflows/pull/89) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-2. ℹ️ Labeled PR [#89](https://github.com/tox-dev/github-workflows/pull/89) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-3. 💪 Opened PR [#89](https://github.com/tox-dev/github-workflows/pull/89) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-4. ℹ️ Labeled PR [#2710](https://github.com/pypa/pipx/pull/2710) in [pypa/pipx](https://github.com/pypa/pipx)
-5. 🎉 Merged PR [#30](https://github.com/gaborbernat/dotfiles/pull/30) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-6. ❌ Closed PR [#31](https://github.com/gaborbernat/dotfiles/pull/31) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-7. ℹ️ Labeled PR [#2713](https://github.com/pypa/pipx/pull/2713) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ℹ️ Labeled PR [#438](https://github.com/tox-dev/tox-ini-fmt/pull/438) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-9. 💪 Opened PR [#438](https://github.com/tox-dev/tox-ini-fmt/pull/438) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-10. ℹ️ Labeled PR [#2712](https://github.com/pypa/pipx/pull/2712) in [pypa/pipx](https://github.com/pypa/pipx)
+
+1. ℹ️ Labeled PR [#89](https://github.com/tox-dev/github-workflows/pull/89) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. ℹ️ Labeled PR [#89](https://github.com/tox-dev/github-workflows/pull/89) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. 💪 Opened PR [#89](https://github.com/tox-dev/github-workflows/pull/89) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. ℹ️ Labeled PR [#2710](https://github.com/pypa/pipx/pull/2710) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#30](https://github.com/gaborbernat/dotfiles/pull/30) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ❌ Closed PR [#31](https://github.com/gaborbernat/dotfiles/pull/31) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#2713](https://github.com/pypa/pipx/pull/2713) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#438](https://github.com/tox-dev/tox-ini-fmt/pull/438) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. 💪 Opened PR [#438](https://github.com/tox-dev/tox-ini-fmt/pull/438) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. ℹ️ Labeled PR [#2712](https://github.com/pypa/pipx/pull/2712) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
