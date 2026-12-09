@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#2720](https://github.com/pypa/pipx/pull/2720) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🎉 Merged PR [#49](https://github.com/tox-dev/python-sbom/pull/49) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-3. ℹ️ Labeled PR [#4584](https://github.com/tox-dev/tox/pull/4584) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. 🎉 Merged PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-5. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-6. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-7. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-8. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-9. 💪 Opened PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-10. ℹ️ Labeled PR [#2722](https://github.com/pypa/pipx/pull/2722) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#49](https://github.com/tox-dev/python-sbom/pull/49) in
+   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+1. ℹ️ Labeled PR [#4584](https://github.com/tox-dev/tox/pull/4584) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. 💪 Opened PR [#32](https://github.com/gaborbernat/dotfiles/pull/32) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#2722](https://github.com/pypa/pipx/pull/2722) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
