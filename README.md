@@ -37,8 +37,10 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#2723](https://github.com/pypa/pipx/pull/2723) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🔒 Closed issue [#2714](https://github.com/pypa/pipx/issues/2714) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2714](https://github.com/pypa/pipx/issues/2714) in [pypa/pipx](https://github.com/pypa/pipx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
