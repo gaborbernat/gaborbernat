@@ -37,16 +37,26 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#301](https://github.com/tox-dev/python-discovery/pull/301) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-2. ❌ Closed PR [#212](https://github.com/gaborbernat/simplint/pull/212) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-3. ℹ️ Reopened PR [#212](https://github.com/gaborbernat/simplint/pull/212) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-4. ❌ Closed PR [#212](https://github.com/gaborbernat/simplint/pull/212) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-5. 🎉 Merged PR [#2721](https://github.com/pypa/pipx/pull/2721) in [pypa/pipx](https://github.com/pypa/pipx)
-6. ℹ️ Unlabeled PR [#3792](https://github.com/pypa/virtualenv/pull/3792) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-7. ℹ️ Labeled PR [#3792](https://github.com/pypa/virtualenv/pull/3792) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-8. 🗣 Commented on [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437#issuecomment-7537512875) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-9. 🎉 Merged PR [#2454](https://github.com/tox-dev/peryx/pull/2454) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-10. ❌ Closed PR [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+
+1. 🎉 Merged PR [#301](https://github.com/tox-dev/python-discovery/pull/301) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ❌ Closed PR [#212](https://github.com/gaborbernat/simplint/pull/212) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Reopened PR [#212](https://github.com/gaborbernat/simplint/pull/212) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ❌ Closed PR [#212](https://github.com/gaborbernat/simplint/pull/212) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. 🎉 Merged PR [#2721](https://github.com/pypa/pipx/pull/2721) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Unlabeled PR [#3792](https://github.com/pypa/virtualenv/pull/3792) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3792](https://github.com/pypa/virtualenv/pull/3792) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🗣 Commented on [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437#issuecomment-7537512875) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. 🎉 Merged PR [#2454](https://github.com/tox-dev/peryx/pull/2454) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+1. ❌ Closed PR [#437](https://github.com/tox-dev/tox-ini-fmt/pull/437) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
