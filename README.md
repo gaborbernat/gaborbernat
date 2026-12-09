@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#95](https://github.com/quotaline/quotaline/pull/95) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. 💪 Opened PR [#95](https://github.com/quotaline/quotaline/pull/95) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. 🎉 Merged PR [#91](https://github.com/quotaline/quotaline/pull/91) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Unlabeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#373](https://github.com/pytest-dev/pytest-env/pull/373) in
-   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-1. ℹ️ Labeled PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1172](https://github.com/tox-dev/filelock/pull/1172) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#299](https://github.com/tox-dev/python-discovery/pull/299) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-
+1. ℹ️ Labeled PR [#180](https://github.com/tox-dev/xml-fmt/pull/180) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+2. ℹ️ Labeled PR [#180](https://github.com/tox-dev/xml-fmt/pull/180) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+3. ℹ️ Labeled PR [#180](https://github.com/tox-dev/xml-fmt/pull/180) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+4. 💪 Opened PR [#180](https://github.com/tox-dev/xml-fmt/pull/180) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+5. ℹ️ Labeled PR [#2578](https://github.com/tox-dev/turbohtml/pull/2578) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ℹ️ Labeled PR [#2578](https://github.com/tox-dev/turbohtml/pull/2578) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled PR [#2578](https://github.com/tox-dev/turbohtml/pull/2578) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. 💪 Opened PR [#2578](https://github.com/tox-dev/turbohtml/pull/2578) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. ℹ️ Labeled PR [#463](https://github.com/tox-dev/tox-uv/pull/463) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+10. ℹ️ Labeled PR [#463](https://github.com/tox-dev/tox-uv/pull/463) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
