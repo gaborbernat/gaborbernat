@@ -37,10 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#2723](https://github.com/pypa/pipx/pull/2723) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2714](https://github.com/pypa/pipx/issues/2714) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled issue [#2581](https://github.com/tox-dev/turbohtml/issues/2581) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. ❗ Opened issue [#2581](https://github.com/tox-dev/turbohtml/issues/2581) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. ℹ️ Labeled issue [#2580](https://github.com/tox-dev/turbohtml/issues/2580) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ❗ Opened issue [#2580](https://github.com/tox-dev/turbohtml/issues/2580) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. ℹ️ Labeled issue [#2579](https://github.com/tox-dev/turbohtml/issues/2579) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ❗ Opened issue [#2579](https://github.com/tox-dev/turbohtml/issues/2579) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled PR [#1180](https://github.com/tox-dev/filelock/pull/1180) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+8. ℹ️ Labeled PR [#1180](https://github.com/tox-dev/filelock/pull/1180) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. 💪 Opened PR [#1180](https://github.com/tox-dev/filelock/pull/1180) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. ℹ️ Labeled PR [#1179](https://github.com/tox-dev/filelock/pull/1179) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
