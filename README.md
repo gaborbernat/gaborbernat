@@ -37,16 +37,11 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. 🎉 Merged PR [#2586](https://github.com/tox-dev/turbohtml/pull/2586) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#2583](https://github.com/tox-dev/turbohtml/pull/2583) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. 🎉 Merged PR [#6835](https://github.com/SchemaStore/schemastore/pull/6835) in [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore)
+2. 🎉 Merged PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+3. 🎉 Merged PR [#2586](https://github.com/tox-dev/turbohtml/pull/2586) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. 🎉 Merged PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. 🎉 Merged PR [#2583](https://github.com/tox-dev/turbohtml/pull/2583) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
