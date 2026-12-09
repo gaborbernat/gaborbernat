@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🚀 Published release [v2.0.4.3](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.3) in
-   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-1. 🚀 Published release [v2.0.4.2](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.2) in
-   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-1. 🚀 Published release [v0.1.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.1.0) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. 💪 Opened PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#1182](https://github.com/tox-dev/filelock/pull/1182) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1182](https://github.com/tox-dev/filelock/pull/1182) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ❌ Closed PR [#139](https://github.com/konewka17/timeline_card/pull/139) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. ❌ Closed PR [#140](https://github.com/konewka17/timeline_card/pull/140) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 🚀 Published release [v2.0.4.1](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.1) in
-   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-
+1. ℹ️ Labeled PR [#2725](https://github.com/pypa/pipx/pull/2725) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#2490](https://github.com/pypa/pipx/pull/2490) in [pypa/pipx](https://github.com/pypa/pipx)
+3. 🚀 Published release [v2.0.4.3](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.3) in [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
+4. 🚀 Published release [v2.0.4.2](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.2) in [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
+5. 🚀 Published release [v0.1.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.1.0) in [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
+6. 💪 Opened PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. ℹ️ Labeled PR [#1182](https://github.com/tox-dev/filelock/pull/1182) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. 💪 Opened PR [#1182](https://github.com/tox-dev/filelock/pull/1182) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. ❌ Closed PR [#139](https://github.com/konewka17/timeline_card/pull/139) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
