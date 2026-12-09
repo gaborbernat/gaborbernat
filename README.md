@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-2. ℹ️ Labeled PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-3. 💪 Opened PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-4. 🚀 Published release [v2.0.4.7](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.7) in [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-5. ℹ️ Labeled PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-6. ℹ️ Labeled PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-7. 💪 Opened PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-8. ℹ️ Labeled PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-9. ℹ️ Labeled PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-10. ℹ️ Labeled PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
+1. ℹ️ Labeled PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 💪 Opened PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🚀 Published release [v2.0.4.7](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.7) in
+   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
+1. ℹ️ Labeled PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 💪 Opened PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
