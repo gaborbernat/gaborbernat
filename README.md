@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2598](https://github.com/tox-dev/turbohtml/pull/2598) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#2598](https://github.com/tox-dev/turbohtml/pull/2598) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❗ Opened issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ❗ Opened issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ❗ Opened issue [#2590](https://github.com/tox-dev/turbohtml/issues/2590) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ❗ Opened issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#1188](https://github.com/tox-dev/filelock/pull/1188) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. ℹ️ Labeled PR [#2598](https://github.com/tox-dev/turbohtml/pull/2598) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. 💪 Opened PR [#2598](https://github.com/tox-dev/turbohtml/pull/2598) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. ❗ Opened issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+4. ❗ Opened issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+5. ❗ Opened issue [#2590](https://github.com/tox-dev/turbohtml/issues/2590) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ℹ️ Labeled issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+7. ℹ️ Labeled issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+8. ❗ Opened issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+9. ℹ️ Labeled issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+10. ℹ️ Labeled PR [#1188](https://github.com/tox-dev/filelock/pull/1188) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
