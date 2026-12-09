@@ -38,22 +38,6 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. 🚀 Published release [v2.0.4.6](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.6) in
-   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-1. 🚀 Published release [v2.0.4.5](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.5) in
-   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-1. ℹ️ Labeled PR [#3807](https://github.com/pypa/virtualenv/pull/3807) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3807](https://github.com/pypa/virtualenv/pull/3807) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#2726](https://github.com/pypa/pipx/pull/2726) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#3806](https://github.com/pypa/virtualenv/pull/3806) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#2490](https://github.com/pypa/pipx/pull/2490) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2727](https://github.com/pypa/pipx/pull/2727) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4585](https://github.com/tox-dev/tox/pull/4585) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4585](https://github.com/tox-dev/tox/pull/4585) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
