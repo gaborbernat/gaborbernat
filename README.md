@@ -37,20 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🗣 Commented on [#2724](https://github.com/pypa/pipx/pull/2724#issuecomment-7553690735) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#6835](https://github.com/SchemaStore/schemastore/pull/6835) in
-   [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore)
-1. 🎉 Merged PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
-   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-1. 🎉 Merged PR [#2586](https://github.com/tox-dev/turbohtml/pull/2586) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#2583](https://github.com/tox-dev/turbohtml/pull/2583) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. ℹ️ Labeled PR [#4587](https://github.com/tox-dev/tox/pull/4587) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. ℹ️ Labeled PR [#3808](https://github.com/pypa/virtualenv/pull/3808) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. ℹ️ Labeled PR [#2728](https://github.com/pypa/pipx/pull/2728) in [pypa/pipx](https://github.com/pypa/pipx)
+4. ℹ️ Labeled PR [#1184](https://github.com/tox-dev/filelock/pull/1184) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+5. 🗣 Commented on [#2724](https://github.com/pypa/pipx/pull/2724#issuecomment-7553690735) in [pypa/pipx](https://github.com/pypa/pipx)
+6. 🎉 Merged PR [#6835](https://github.com/SchemaStore/schemastore/pull/6835) in [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore)
+7. 🎉 Merged PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+8. 🎉 Merged PR [#2586](https://github.com/tox-dev/turbohtml/pull/2586) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. 🎉 Merged PR [#2585](https://github.com/tox-dev/turbohtml/pull/2585) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+10. 🎉 Merged PR [#2583](https://github.com/tox-dev/turbohtml/pull/2583) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
