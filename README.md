@@ -37,16 +37,24 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#2722](https://github.com/pypa/pipx/pull/2722) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🎉 Merged PR [#2719](https://github.com/pypa/pipx/pull/2719) in [pypa/pipx](https://github.com/pypa/pipx)
-3. 🗣 Commented on [#14653](https://github.com/ghostty-org/ghostty/pull/14653#issuecomment-7540328048) in [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)
-4. 🎉 Merged PR [#99](https://github.com/quotaline/quotaline/pull/99) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
-5. 🎉 Merged PR [#1175](https://github.com/tox-dev/filelock/pull/1175) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-6. 🎉 Merged PR [#1176](https://github.com/tox-dev/filelock/pull/1176) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. ℹ️ Labeled PR [#2723](https://github.com/pypa/pipx/pull/2723) in [pypa/pipx](https://github.com/pypa/pipx)
-8. 💪 Opened PR [#2723](https://github.com/pypa/pipx/pull/2723) in [pypa/pipx](https://github.com/pypa/pipx)
-9. 🎉 Merged PR [#3805](https://github.com/pypa/virtualenv/pull/3805) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-10. 🔒 Closed issue [#3800](https://github.com/pypa/virtualenv/issues/3800) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#2719](https://github.com/pypa/pipx/pull/2719) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🗣 Commented on [#14653](https://github.com/ghostty-org/ghostty/pull/14653#issuecomment-7540328048) in
+   [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)
+1. 🎉 Merged PR [#99](https://github.com/quotaline/quotaline/pull/99) in
+   [quotaline/quotaline](https://github.com/quotaline/quotaline)
+1. 🎉 Merged PR [#1175](https://github.com/tox-dev/filelock/pull/1175) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#1176](https://github.com/tox-dev/filelock/pull/1176) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#2723](https://github.com/pypa/pipx/pull/2723) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2723](https://github.com/pypa/pipx/pull/2723) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#3805](https://github.com/pypa/virtualenv/pull/3805) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🔒 Closed issue [#3800](https://github.com/pypa/virtualenv/issues/3800) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
