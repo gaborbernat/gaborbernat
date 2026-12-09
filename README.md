@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-2. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-3. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-4. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-5. 💪 Opened PR [#213](https://github.com/gaborbernat/simplint/pull/213) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-6. ℹ️ Labeled issue [#1181](https://github.com/tox-dev/filelock/issues/1181) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. ❗ Opened issue [#1181](https://github.com/tox-dev/filelock/issues/1181) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. ℹ️ Labeled issue [#2582](https://github.com/tox-dev/turbohtml/issues/2582) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-9. ❗ Opened issue [#2582](https://github.com/tox-dev/turbohtml/issues/2582) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-10. ℹ️ Labeled PR [#302](https://github.com/tox-dev/python-discovery/pull/302) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+
+1. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Labeled PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. 💪 Opened PR [#213](https://github.com/gaborbernat/simplint/pull/213) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Labeled issue [#1181](https://github.com/tox-dev/filelock/issues/1181) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ❗ Opened issue [#1181](https://github.com/tox-dev/filelock/issues/1181) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled issue [#2582](https://github.com/tox-dev/turbohtml/issues/2582) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ❗ Opened issue [#2582](https://github.com/tox-dev/turbohtml/issues/2582) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#302](https://github.com/tox-dev/python-discovery/pull/302) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
