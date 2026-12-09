@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#211](https://github.com/gaborbernat/simplint/pull/211) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-2. 🎉 Merged PR [#180](https://github.com/tox-dev/xml-fmt/pull/180) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
-3. 🎉 Merged PR [#463](https://github.com/tox-dev/tox-uv/pull/463) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-4. 🎉 Merged PR [#74](https://github.com/tox-dev/tox-toml-fmt/pull/74) in [tox-dev/tox-toml-fmt](https://github.com/tox-dev/tox-toml-fmt)
-5. 🎉 Merged PR [#441](https://github.com/tox-dev/tox-ini-fmt/pull/441) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-6. 🎉 Merged PR [#366](https://github.com/tox-dev/tox-gh/pull/366) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
-7. 🎉 Merged PR [#4583](https://github.com/tox-dev/tox/pull/4583) in [tox-dev/tox](https://github.com/tox-dev/tox)
-8. 🎉 Merged PR [#580](https://github.com/tox-dev/toml-fmt/pull/580) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-9. 🎉 Merged PR [#1162](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1162) in [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-10. 🎉 Merged PR [#431](https://github.com/tox-dev/sphinx-argparse-cli/pull/431) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+
+1. 🎉 Merged PR [#211](https://github.com/gaborbernat/simplint/pull/211) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. 🎉 Merged PR [#180](https://github.com/tox-dev/xml-fmt/pull/180) in
+   [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+1. 🎉 Merged PR [#463](https://github.com/tox-dev/tox-uv/pull/463) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. 🎉 Merged PR [#74](https://github.com/tox-dev/tox-toml-fmt/pull/74) in
+   [tox-dev/tox-toml-fmt](https://github.com/tox-dev/tox-toml-fmt)
+1. 🎉 Merged PR [#441](https://github.com/tox-dev/tox-ini-fmt/pull/441) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. 🎉 Merged PR [#366](https://github.com/tox-dev/tox-gh/pull/366) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+1. 🎉 Merged PR [#4583](https://github.com/tox-dev/tox/pull/4583) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#580](https://github.com/tox-dev/toml-fmt/pull/580) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. 🎉 Merged PR [#1162](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1162) in
+   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
+1. 🎉 Merged PR [#431](https://github.com/tox-dev/sphinx-argparse-cli/pull/431) in
+   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
