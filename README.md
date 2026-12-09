@@ -37,23 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#3806](https://github.com/pypa/virtualenv/pull/3806) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#2490](https://github.com/pypa/pipx/pull/2490) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2727](https://github.com/pypa/pipx/pull/2727) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4585](https://github.com/tox-dev/tox/pull/4585) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4585](https://github.com/tox-dev/tox/pull/4585) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🚀 Published release [v2.0.4.4](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.4) in
-   [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
-1. 🚀 Published release [v0.2.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.2.0) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. ℹ️ Labeled PR [#2586](https://github.com/tox-dev/turbohtml/pull/2586) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#2586](https://github.com/tox-dev/turbohtml/pull/2586) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❌ Closed PR [#2724](https://github.com/pypa/pipx/pull/2724) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#3807](https://github.com/pypa/virtualenv/pull/3807) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. 💪 Opened PR [#3807](https://github.com/pypa/virtualenv/pull/3807) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. ℹ️ Labeled PR [#2726](https://github.com/pypa/pipx/pull/2726) in [pypa/pipx](https://github.com/pypa/pipx)
+4. ℹ️ Labeled PR [#3806](https://github.com/pypa/virtualenv/pull/3806) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+5. ℹ️ Labeled PR [#2490](https://github.com/pypa/pipx/pull/2490) in [pypa/pipx](https://github.com/pypa/pipx)
+6. ℹ️ Labeled PR [#2727](https://github.com/pypa/pipx/pull/2727) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#4585](https://github.com/tox-dev/tox/pull/4585) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Labeled PR [#4585](https://github.com/tox-dev/tox/pull/4585) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. 🚀 Published release [v2.0.4.4](https://github.com/gaborbernat/timeline_card/releases/tag/v2.0.4.4) in [gaborbernat/timeline_card](https://github.com/gaborbernat/timeline_card)
+10. 🚀 Published release [v0.2.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.2.0) in [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
