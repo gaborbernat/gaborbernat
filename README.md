@@ -37,17 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2740](https://github.com/pypa/pipx/pull/2740) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2740](https://github.com/pypa/pipx/pull/2740) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled issue [#3812](https://github.com/pypa/virtualenv/issues/3812) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ❗ Opened issue [#3812](https://github.com/pypa/virtualenv/issues/3812) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-
+1. 🔒 Closed issue [#3812](https://github.com/pypa/virtualenv/issues/3812) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. ℹ️ Labeled PR [#181](https://github.com/tox-dev/xml-fmt/pull/181) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+3. ℹ️ Labeled PR [#2741](https://github.com/pypa/pipx/pull/2741) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 💪 Opened PR [#2741](https://github.com/pypa/pipx/pull/2741) in [pypa/pipx](https://github.com/pypa/pipx)
+5. ℹ️ Unlabeled PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
+6. ℹ️ Labeled PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#3813](https://github.com/pypa/virtualenv/pull/3813) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+8. ℹ️ Labeled PR [#442](https://github.com/tox-dev/tox-ini-fmt/pull/442) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+9. ℹ️ Labeled PR [#770](https://github.com/tox-dev/platformdirs/pull/770) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+10. ℹ️ Labeled PR [#3814](https://github.com/pypa/virtualenv/pull/3814) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
