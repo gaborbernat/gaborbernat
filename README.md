@@ -37,12 +37,8 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#954](https://github.com/tox-dev/pipdeptree/pull/954) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#954](https://github.com/tox-dev/pipdeptree/pull/954) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-
+1. ℹ️ Labeled PR [#954](https://github.com/tox-dev/pipdeptree/pull/954) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+2. 💪 Opened PR [#954](https://github.com/tox-dev/pipdeptree/pull/954) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
