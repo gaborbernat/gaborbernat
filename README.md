@@ -38,18 +38,6 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. ℹ️ Labeled PR [#1193](https://github.com/tox-dev/filelock/pull/1193) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1193](https://github.com/tox-dev/filelock/pull/1193) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#2736](https://github.com/pypa/pipx/pull/2736) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#1191](https://github.com/tox-dev/filelock/pull/1191) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#3811](https://github.com/pypa/virtualenv/pull/3811) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#1192](https://github.com/tox-dev/filelock/pull/1192) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
