@@ -37,9 +37,9 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🔓 Reopened issue [#2714](https://github.com/pypa/pipx/issues/2714) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#1191](https://github.com/tox-dev/filelock/pull/1191) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+2. ℹ️ Labeled PR [#3811](https://github.com/pypa/virtualenv/pull/3811) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. ℹ️ Labeled PR [#1192](https://github.com/tox-dev/filelock/pull/1192) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
