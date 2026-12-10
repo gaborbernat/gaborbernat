@@ -37,16 +37,24 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#2741](https://github.com/pypa/pipx/pull/2741) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🎉 Merged PR [#2740](https://github.com/pypa/pipx/pull/2740) in [pypa/pipx](https://github.com/pypa/pipx)
-3. 🔒 Closed issue [#2734](https://github.com/pypa/pipx/issues/2734) in [pypa/pipx](https://github.com/pypa/pipx)
-4. 🎉 Merged PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
-5. 🔒 Closed issue [#769](https://github.com/tox-dev/platformdirs/issues/769) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-6. ℹ️ Labeled PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-7. 💪 Opened PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-8. ❌ Closed PR [#3814](https://github.com/pypa/virtualenv/pull/3814) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-9. 🔒 Closed issue [#3812](https://github.com/pypa/virtualenv/issues/3812) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-10. ℹ️ Labeled PR [#181](https://github.com/tox-dev/xml-fmt/pull/181) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+1. 🎉 Merged PR [#2740](https://github.com/pypa/pipx/pull/2740) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#2734](https://github.com/pypa/pipx/issues/2734) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2739](https://github.com/pypa/pipx/pull/2739) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#769](https://github.com/tox-dev/platformdirs/issues/769) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 💪 Opened PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ❌ Closed PR [#3814](https://github.com/pypa/virtualenv/pull/3814) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🔒 Closed issue [#3812](https://github.com/pypa/virtualenv/issues/3812) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#181](https://github.com/tox-dev/xml-fmt/pull/181) in
+   [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
