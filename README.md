@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#4594](https://github.com/tox-dev/tox/pull/4594) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. 🎉 Merged PR [#3817](https://github.com/pypa/virtualenv/pull/3817) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-3. 🎉 Merged PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-4. 🔒 Closed issue [#375](https://github.com/pytest-dev/pytest-env/issues/375) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-5. 🎉 Merged PR [#377](https://github.com/pytest-dev/pytest-env/pull/377) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-6. 🎉 Merged PR [#376](https://github.com/pytest-dev/pytest-env/pull/376) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-7. 🎉 Merged PR [#951](https://github.com/tox-dev/pipdeptree/pull/951) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-8. 🎉 Merged PR [#948](https://github.com/tox-dev/pipdeptree/pull/948) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-9. 🎉 Merged PR [#947](https://github.com/tox-dev/pipdeptree/pull/947) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-10. 🎉 Merged PR [#954](https://github.com/tox-dev/pipdeptree/pull/954) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#3817](https://github.com/pypa/virtualenv/pull/3817) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🔒 Closed issue [#375](https://github.com/pytest-dev/pytest-env/issues/375) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. 🎉 Merged PR [#377](https://github.com/pytest-dev/pytest-env/pull/377) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. 🎉 Merged PR [#376](https://github.com/pytest-dev/pytest-env/pull/376) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. 🎉 Merged PR [#951](https://github.com/tox-dev/pipdeptree/pull/951) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#948](https://github.com/tox-dev/pipdeptree/pull/948) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#947](https://github.com/tox-dev/pipdeptree/pull/947) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#954](https://github.com/tox-dev/pipdeptree/pull/954) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
