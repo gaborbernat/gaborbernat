@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2735](https://github.com/pypa/pipx/pull/2735) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2731](https://github.com/pypa/pipx/pull/2731) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2730](https://github.com/pypa/pipx/pull/2730) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2732](https://github.com/pypa/pipx/pull/2732) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🎉 Merged PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🔒 Closed issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🎉 Merged PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🔒 Closed issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. ℹ️ Assigned issue [#2734](https://github.com/pypa/pipx/issues/2734) in [pypa/pipx](https://github.com/pypa/pipx)
+2. 🔒 Closed issue [#2733](https://github.com/pypa/pipx/issues/2733) in [pypa/pipx](https://github.com/pypa/pipx)
+3. ℹ️ Labeled PR [#2735](https://github.com/pypa/pipx/pull/2735) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 🎉 Merged PR [#2731](https://github.com/pypa/pipx/pull/2731) in [pypa/pipx](https://github.com/pypa/pipx)
+5. 🎉 Merged PR [#2730](https://github.com/pypa/pipx/pull/2730) in [pypa/pipx](https://github.com/pypa/pipx)
+6. 🎉 Merged PR [#2732](https://github.com/pypa/pipx/pull/2732) in [pypa/pipx](https://github.com/pypa/pipx)
+7. 🔒 Closed issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+8. 🎉 Merged PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+9. 🔒 Closed issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+10. 🎉 Merged PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
