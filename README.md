@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#2730](https://github.com/pypa/pipx/pull/2730) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🎉 Merged PR [#2732](https://github.com/pypa/pipx/pull/2732) in [pypa/pipx](https://github.com/pypa/pipx)
-3. 🔒 Closed issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-4. 🎉 Merged PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-5. 🔒 Closed issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-6. 🎉 Merged PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-7. 🔒 Closed issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. 🎉 Merged PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-9. 🎉 Merged PR [#4590](https://github.com/tox-dev/tox/pull/4590) in [tox-dev/tox](https://github.com/tox-dev/tox)
-10. 🔒 Closed issue [#2597](https://github.com/tox-dev/turbohtml/issues/2597) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#2732](https://github.com/pypa/pipx/pull/2732) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🔒 Closed issue [#303](https://github.com/tox-dev/python-discovery/issues/303) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🎉 Merged PR [#305](https://github.com/tox-dev/python-discovery/pull/305) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🔒 Closed issue [#304](https://github.com/tox-dev/python-discovery/issues/304) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🎉 Merged PR [#306](https://github.com/tox-dev/python-discovery/pull/306) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🔒 Closed issue [#1189](https://github.com/tox-dev/filelock/issues/1189) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#1190](https://github.com/tox-dev/filelock/pull/1190) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#4590](https://github.com/tox-dev/tox/pull/4590) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🔒 Closed issue [#2597](https://github.com/tox-dev/turbohtml/issues/2597) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
