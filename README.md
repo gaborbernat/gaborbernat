@@ -38,8 +38,6 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. ℹ️ Assigned issue [#2734](https://github.com/pypa/pipx/issues/2734) in [pypa/pipx](https://github.com/pypa/pipx)
-
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
