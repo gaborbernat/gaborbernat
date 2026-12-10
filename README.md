@@ -38,27 +38,6 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. ℹ️ Labeled PR [#952](https://github.com/tox-dev/pipdeptree/pull/952) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#952](https://github.com/tox-dev/pipdeptree/pull/952) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#1194](https://github.com/tox-dev/filelock/pull/1194) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 💪 Opened PR [#1194](https://github.com/tox-dev/filelock/pull/1194) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#3817](https://github.com/pypa/virtualenv/pull/3817) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3817](https://github.com/pypa/virtualenv/pull/3817) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#951](https://github.com/tox-dev/pipdeptree/pull/951) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#951](https://github.com/tox-dev/pipdeptree/pull/951) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#950](https://github.com/tox-dev/pipdeptree/pull/950) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 💪 Opened PR [#950](https://github.com/tox-dev/pipdeptree/pull/950) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
