@@ -37,16 +37,22 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#376](https://github.com/pytest-dev/pytest-env/pull/376) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-2. 💪 Opened PR [#376](https://github.com/pytest-dev/pytest-env/pull/376) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-3. ℹ️ Labeled PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-4. 🎉 Merged PR [#1193](https://github.com/tox-dev/filelock/pull/1193) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-5. ℹ️ Labeled PR [#2743](https://github.com/pypa/pipx/pull/2743) in [pypa/pipx](https://github.com/pypa/pipx)
-6. 💪 Opened PR [#2743](https://github.com/pypa/pipx/pull/2743) in [pypa/pipx](https://github.com/pypa/pipx)
-7. ℹ️ Labeled PR [#4596](https://github.com/tox-dev/tox/pull/4596) in [tox-dev/tox](https://github.com/tox-dev/tox)
-8. ℹ️ Labeled PR [#4596](https://github.com/tox-dev/tox/pull/4596) in [tox-dev/tox](https://github.com/tox-dev/tox)
-9. 💪 Opened PR [#4596](https://github.com/tox-dev/tox/pull/4596) in [tox-dev/tox](https://github.com/tox-dev/tox)
-10. ℹ️ Labeled PR [#4595](https://github.com/tox-dev/tox/pull/4595) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
+1. ℹ️ Labeled PR [#376](https://github.com/pytest-dev/pytest-env/pull/376) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. 💪 Opened PR [#376](https://github.com/pytest-dev/pytest-env/pull/376) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. ℹ️ Labeled PR [#3815](https://github.com/pypa/virtualenv/pull/3815) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#1193](https://github.com/tox-dev/filelock/pull/1193) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#2743](https://github.com/pypa/pipx/pull/2743) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2743](https://github.com/pypa/pipx/pull/2743) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#4596](https://github.com/tox-dev/tox/pull/4596) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4596](https://github.com/tox-dev/tox/pull/4596) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 💪 Opened PR [#4596](https://github.com/tox-dev/tox/pull/4596) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4595](https://github.com/tox-dev/tox/pull/4595) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
