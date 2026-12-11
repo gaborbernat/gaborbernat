@@ -37,16 +37,26 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#4670](https://github.com/tox-dev/tox/pull/4670) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. 🎉 Merged PR [#4618](https://github.com/tox-dev/tox/pull/4618) in [tox-dev/tox](https://github.com/tox-dev/tox)
-3. ℹ️ Labeled PR [#2617](https://github.com/tox-dev/turbohtml/pull/2617) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-4. 💪 Opened PR [#2617](https://github.com/tox-dev/turbohtml/pull/2617) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-5. 🔒 Closed issue [#2613](https://github.com/tox-dev/turbohtml/issues/2613) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-6. 🎉 Merged PR [#2615](https://github.com/tox-dev/turbohtml/pull/2615) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. ℹ️ Labeled issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-8. ❗ Opened issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-9. ℹ️ Labeled issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-10. ❗ Opened issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#4618](https://github.com/tox-dev/tox/pull/4618) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#2617](https://github.com/tox-dev/turbohtml/pull/2617) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 💪 Opened PR [#2617](https://github.com/tox-dev/turbohtml/pull/2617) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2613](https://github.com/tox-dev/turbohtml/issues/2613) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#2615](https://github.com/tox-dev/turbohtml/pull/2615) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ❗ Opened issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ❗ Opened issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
