@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ❗ Opened issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ❗ Opened issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ❗ Opened issue [#970](https://github.com/tox-dev/pipdeptree/issues/970) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled issue [#970](https://github.com/tox-dev/pipdeptree/issues/970) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled issue [#969](https://github.com/tox-dev/pipdeptree/issues/969) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ❗ Opened issue [#969](https://github.com/tox-dev/pipdeptree/issues/969) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled issue [#968](https://github.com/tox-dev/pipdeptree/issues/968) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ❗ Opened issue [#968](https://github.com/tox-dev/pipdeptree/issues/968) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-
+1. ℹ️ Labeled issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+2. ❗ Opened issue [#972](https://github.com/tox-dev/pipdeptree/issues/972) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+3. ℹ️ Labeled issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+4. ❗ Opened issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+5. ❗ Opened issue [#970](https://github.com/tox-dev/pipdeptree/issues/970) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+6. ℹ️ Labeled issue [#970](https://github.com/tox-dev/pipdeptree/issues/970) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+7. ℹ️ Labeled issue [#969](https://github.com/tox-dev/pipdeptree/issues/969) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+8. ❗ Opened issue [#969](https://github.com/tox-dev/pipdeptree/issues/969) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+9. ℹ️ Labeled issue [#968](https://github.com/tox-dev/pipdeptree/issues/968) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+10. ❗ Opened issue [#968](https://github.com/tox-dev/pipdeptree/issues/968) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
