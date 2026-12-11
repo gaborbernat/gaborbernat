@@ -37,18 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2751](https://github.com/pypa/pipx/pull/2751) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2751](https://github.com/pypa/pipx/pull/2751) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4681](https://github.com/tox-dev/tox/pull/4681) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4678](https://github.com/tox-dev/tox/pull/4678) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4678](https://github.com/tox-dev/tox/pull/4678) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#2748](https://github.com/pypa/pipx/pull/2748) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4671](https://github.com/tox-dev/tox/pull/4671) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. 🔒 Closed issue [#4628](https://github.com/tox-dev/tox/issues/4628) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. 🔒 Closed issue [#4666](https://github.com/tox-dev/tox/issues/4666) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. 🔒 Closed issue [#4664](https://github.com/tox-dev/tox/issues/4664) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. 🔒 Closed issue [#4647](https://github.com/tox-dev/tox/issues/4647) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. 🔒 Closed issue [#4629](https://github.com/tox-dev/tox/issues/4629) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. 🔒 Closed issue [#4632](https://github.com/tox-dev/tox/issues/4632) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. 🔒 Closed issue [#4650](https://github.com/tox-dev/tox/issues/4650) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. 🔒 Closed issue [#4643](https://github.com/tox-dev/tox/issues/4643) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. 🔒 Closed issue [#4621](https://github.com/tox-dev/tox/issues/4621) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. 🔒 Closed issue [#4655](https://github.com/tox-dev/tox/issues/4655) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
