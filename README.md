@@ -37,16 +37,18 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#4681](https://github.com/tox-dev/tox/pull/4681) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
-5. ℹ️ Labeled PR [#4678](https://github.com/tox-dev/tox/pull/4678) in [tox-dev/tox](https://github.com/tox-dev/tox)
-6. ℹ️ Labeled PR [#4678](https://github.com/tox-dev/tox/pull/4678) in [tox-dev/tox](https://github.com/tox-dev/tox)
-7. ℹ️ Labeled PR [#2748](https://github.com/pypa/pipx/pull/2748) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ℹ️ Labeled PR [#4671](https://github.com/tox-dev/tox/pull/4671) in [tox-dev/tox](https://github.com/tox-dev/tox)
-9. ℹ️ Labeled PR [#4682](https://github.com/tox-dev/tox/pull/4682) in [tox-dev/tox](https://github.com/tox-dev/tox)
-10. ℹ️ Labeled PR [#4682](https://github.com/tox-dev/tox/pull/4682) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2750](https://github.com/pypa/pipx/pull/2750) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#4678](https://github.com/tox-dev/tox/pull/4678) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4678](https://github.com/tox-dev/tox/pull/4678) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#2748](https://github.com/pypa/pipx/pull/2748) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#4671](https://github.com/tox-dev/tox/pull/4671) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4682](https://github.com/tox-dev/tox/pull/4682) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4682](https://github.com/tox-dev/tox/pull/4682) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
