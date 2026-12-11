@@ -37,18 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
 1. 🎉 Merged PR [#4602](https://github.com/tox-dev/tox/pull/4602) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4597](https://github.com/tox-dev/tox/pull/4597) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4606](https://github.com/tox-dev/tox/pull/4606) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4605](https://github.com/tox-dev/tox/pull/4605) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4604](https://github.com/tox-dev/tox/pull/4604) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4603](https://github.com/tox-dev/tox/pull/4603) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4601](https://github.com/tox-dev/tox/pull/4601) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4600](https://github.com/tox-dev/tox/pull/4600) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4599](https://github.com/tox-dev/tox/pull/4599) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4598](https://github.com/tox-dev/tox/pull/4598) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+2. 🎉 Merged PR [#4597](https://github.com/tox-dev/tox/pull/4597) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. 🎉 Merged PR [#4606](https://github.com/tox-dev/tox/pull/4606) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. 🎉 Merged PR [#4605](https://github.com/tox-dev/tox/pull/4605) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. 🎉 Merged PR [#4604](https://github.com/tox-dev/tox/pull/4604) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. 🎉 Merged PR [#4603](https://github.com/tox-dev/tox/pull/4603) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. 🎉 Merged PR [#4601](https://github.com/tox-dev/tox/pull/4601) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. 🎉 Merged PR [#4600](https://github.com/tox-dev/tox/pull/4600) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. 🎉 Merged PR [#4599](https://github.com/tox-dev/tox/pull/4599) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. 🎉 Merged PR [#4598](https://github.com/tox-dev/tox/pull/4598) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
