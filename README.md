@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#392](https://github.com/tox-dev/pyproject-api/pull/392) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-2. ℹ️ Labeled PR [#1197](https://github.com/tox-dev/filelock/pull/1197) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-3. ℹ️ Labeled PR [#1197](https://github.com/tox-dev/filelock/pull/1197) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-4. ℹ️ Labeled PR [#469](https://github.com/tox-dev/tox-uv/pull/469) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-5. ℹ️ Labeled PR [#469](https://github.com/tox-dev/tox-uv/pull/469) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-6. ℹ️ Labeled PR [#468](https://github.com/tox-dev/tox-uv/pull/468) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-7. ℹ️ Labeled PR [#468](https://github.com/tox-dev/tox-uv/pull/468) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-8. ℹ️ Labeled PR [#4720](https://github.com/tox-dev/tox/pull/4720) in [tox-dev/tox](https://github.com/tox-dev/tox)
-9. ℹ️ Labeled PR [#307](https://github.com/tox-dev/python-discovery/pull/307) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-10. ℹ️ Labeled PR [#467](https://github.com/tox-dev/tox-uv/pull/467) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+
+1. ℹ️ Labeled PR [#392](https://github.com/tox-dev/pyproject-api/pull/392) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. ℹ️ Labeled PR [#1197](https://github.com/tox-dev/filelock/pull/1197) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1197](https://github.com/tox-dev/filelock/pull/1197) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#469](https://github.com/tox-dev/tox-uv/pull/469) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#469](https://github.com/tox-dev/tox-uv/pull/469) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#468](https://github.com/tox-dev/tox-uv/pull/468) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#468](https://github.com/tox-dev/tox-uv/pull/468) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#4720](https://github.com/tox-dev/tox/pull/4720) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#307](https://github.com/tox-dev/python-discovery/pull/307) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#467](https://github.com/tox-dev/tox-uv/pull/467) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
