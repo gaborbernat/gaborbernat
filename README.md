@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2619](https://github.com/tox-dev/turbohtml/pull/2619) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-2. 🔒 Closed issue [#2618](https://github.com/tox-dev/turbohtml/issues/2618) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-3. 🔒 Closed issue [#4669](https://github.com/tox-dev/tox/issues/4669) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. 🎉 Merged PR [#4715](https://github.com/tox-dev/tox/pull/4715) in [tox-dev/tox](https://github.com/tox-dev/tox)
-5. 🎉 Merged PR [#2756](https://github.com/pypa/pipx/pull/2756) in [pypa/pipx](https://github.com/pypa/pipx)
-6. 🎉 Merged PR [#974](https://github.com/tox-dev/pipdeptree/pull/974) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-7. 🔒 Closed issue [#961](https://github.com/tox-dev/pipdeptree/issues/961) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-8. 🎉 Merged PR [#973](https://github.com/tox-dev/pipdeptree/pull/973) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-9. 🔒 Closed issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-10. 🔒 Closed issue [#960](https://github.com/tox-dev/pipdeptree/issues/960) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+
+1. 🎉 Merged PR [#2619](https://github.com/tox-dev/turbohtml/pull/2619) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2618](https://github.com/tox-dev/turbohtml/issues/2618) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#4669](https://github.com/tox-dev/tox/issues/4669) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#4715](https://github.com/tox-dev/tox/pull/4715) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#2756](https://github.com/pypa/pipx/pull/2756) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#974](https://github.com/tox-dev/pipdeptree/pull/974) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🔒 Closed issue [#961](https://github.com/tox-dev/pipdeptree/issues/961) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#973](https://github.com/tox-dev/pipdeptree/pull/973) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🔒 Closed issue [#971](https://github.com/tox-dev/pipdeptree/issues/971) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🔒 Closed issue [#960](https://github.com/tox-dev/pipdeptree/issues/960) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
