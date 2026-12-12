@@ -37,16 +37,22 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#772](https://github.com/tox-dev/platformdirs/pull/772) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-2. ℹ️ Labeled PR [#772](https://github.com/tox-dev/platformdirs/pull/772) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-3. ℹ️ Labeled PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. ℹ️ Labeled PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
-5. ℹ️ Labeled PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
-6. 💪 Opened PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
-7. 🎉 Merged PR [#4705](https://github.com/tox-dev/tox/pull/4705) in [tox-dev/tox](https://github.com/tox-dev/tox)
-8. 🔒 Closed issue [#4626](https://github.com/tox-dev/tox/issues/4626) in [tox-dev/tox](https://github.com/tox-dev/tox)
-9. 🔒 Closed issue [#1199](https://github.com/tox-dev/filelock/issues/1199) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-10. 🎉 Merged PR [#2619](https://github.com/tox-dev/turbohtml/pull/2619) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
+1. ℹ️ Labeled PR [#772](https://github.com/tox-dev/platformdirs/pull/772) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#772](https://github.com/tox-dev/platformdirs/pull/772) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 💪 Opened PR [#4726](https://github.com/tox-dev/tox/pull/4726) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#4705](https://github.com/tox-dev/tox/pull/4705) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🔒 Closed issue [#4626](https://github.com/tox-dev/tox/issues/4626) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🔒 Closed issue [#1199](https://github.com/tox-dev/filelock/issues/1199) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#2619](https://github.com/tox-dev/turbohtml/pull/2619) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
