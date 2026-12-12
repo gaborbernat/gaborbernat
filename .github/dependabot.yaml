@@ -5,6 +5,9 @@ updates:
     schedule:
       interval: "weekly"
       day: "tuesday"
+    ignore:
+      - dependency-name: "lowlighter/metrics"
+        versions: ["4"] # The v4 branch has no action manifest.
     groups:
       github-actions:
         patterns:
