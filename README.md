@@ -37,18 +37,9 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
 1. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Unlabeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4733](https://github.com/tox-dev/tox/pull/4733) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Unlabeled PR [#4733](https://github.com/tox-dev/tox/pull/4733) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4733](https://github.com/tox-dev/tox/pull/4733) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4731](https://github.com/tox-dev/tox/pull/4731) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Unlabeled PR [#4731](https://github.com/tox-dev/tox/pull/4731) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4731](https://github.com/tox-dev/tox/pull/4731) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4745](https://github.com/tox-dev/tox/pull/4745) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+2. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. ℹ️ Unlabeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
