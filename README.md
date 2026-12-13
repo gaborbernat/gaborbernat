@@ -37,22 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#48](https://github.com/gaborbernat/gaborbernat/pull/48) in
-   [gaborbernat/gaborbernat](https://github.com/gaborbernat/gaborbernat)
-1. 🎉 Merged PR [#987](https://github.com/tox-dev/pipdeptree/pull/987) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 🔒 Closed issue [#970](https://github.com/tox-dev/pipdeptree/issues/970) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. 🎉 Merged PR [#1207](https://github.com/tox-dev/filelock/pull/1207) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🔒 Closed issue [#4622](https://github.com/tox-dev/tox/issues/4622) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4698](https://github.com/tox-dev/tox/pull/4698) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🔒 Closed issue [#4631](https://github.com/tox-dev/tox/issues/4631) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4706](https://github.com/tox-dev/tox/pull/4706) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🔒 Closed issue [#4620](https://github.com/tox-dev/tox/issues/4620) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4714](https://github.com/tox-dev/tox/pull/4714) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. ℹ️ Unlabeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#4733](https://github.com/tox-dev/tox/pull/4733) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. ℹ️ Unlabeled PR [#4733](https://github.com/tox-dev/tox/pull/4733) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. ℹ️ Labeled PR [#4733](https://github.com/tox-dev/tox/pull/4733) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#4731](https://github.com/tox-dev/tox/pull/4731) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Unlabeled PR [#4731](https://github.com/tox-dev/tox/pull/4731) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#4731](https://github.com/tox-dev/tox/pull/4731) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. ℹ️ Labeled PR [#4745](https://github.com/tox-dev/tox/pull/4745) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
