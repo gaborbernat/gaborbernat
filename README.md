@@ -38,10 +38,6 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Unlabeled PR [#4735](https://github.com/tox-dev/tox/pull/4735) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
