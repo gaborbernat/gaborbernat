@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in
-   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-1. 💪 Opened PR [#154](https://github.com/konewka17/timeline_card/pull/154) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#153](https://github.com/konewka17/timeline_card/pull/153) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#152](https://github.com/konewka17/timeline_card/pull/152) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#151](https://github.com/konewka17/timeline_card/pull/151) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#150](https://github.com/konewka17/timeline_card/pull/150) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#149](https://github.com/konewka17/timeline_card/pull/149) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#148](https://github.com/konewka17/timeline_card/pull/148) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#147](https://github.com/konewka17/timeline_card/pull/147) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#146](https://github.com/konewka17/timeline_card/pull/146) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-
+1. 🎉 Merged PR [#2456](https://github.com/tox-dev/peryx/pull/2456) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+2. 🎉 Merged PR [#322](https://github.com/tox-dev/PyVenvManage/pull/322) in [tox-dev/PyVenvManage](https://github.com/tox-dev/PyVenvManage)
+3. 🎉 Merged PR [#445](https://github.com/tox-dev/tox-ini-fmt/pull/445) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+4. 🎉 Merged PR [#339](https://github.com/gaborbernat/bump-deps-index/pull/339) in [gaborbernat/bump-deps-index](https://github.com/gaborbernat/bump-deps-index)
+5. 🎉 Merged PR [#472](https://github.com/tox-dev/tox-uv/pull/472) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+6. 🎉 Merged PR [#3829](https://github.com/pypa/virtualenv/pull/3829) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+7. 🎉 Merged PR [#102](https://github.com/quotaline/quotaline/pull/102) in [quotaline/quotaline](https://github.com/quotaline/quotaline)
+8. 🎉 Merged PR [#327](https://github.com/pytest-dev/pytest-print/pull/327) in [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
+9. 🎉 Merged PR [#50](https://github.com/tox-dev/python-sbom/pull/50) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+10. 🎉 Merged PR [#2761](https://github.com/pypa/pipx/pull/2761) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
