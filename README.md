@@ -37,16 +37,24 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#4732](https://github.com/tox-dev/tox/pull/4732) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. ℹ️ Labeled PR [#1209](https://github.com/tox-dev/filelock/pull/1209) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-3. 🎉 Merged PR [#4734](https://github.com/tox-dev/tox/pull/4734) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. ℹ️ Labeled PR [#581](https://github.com/tox-dev/toml-fmt/pull/581) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-5. ℹ️ Labeled PR [#581](https://github.com/tox-dev/toml-fmt/pull/581) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-6. 🎉 Merged PR [#4736](https://github.com/tox-dev/tox/pull/4736) in [tox-dev/tox](https://github.com/tox-dev/tox)
-7. 🎉 Merged PR [#4729](https://github.com/tox-dev/tox/pull/4729) in [tox-dev/tox](https://github.com/tox-dev/tox)
-8. ℹ️ Labeled PR [#344](https://github.com/tox-dev/devpi-process/pull/344) in [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
-9. ℹ️ Labeled PR [#245](https://github.com/tox-dev/pre-commit-uv/pull/245) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-10. ℹ️ Labeled PR [#3826](https://github.com/pypa/virtualenv/pull/3826) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#1209](https://github.com/tox-dev/filelock/pull/1209) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#4734](https://github.com/tox-dev/tox/pull/4734) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#581](https://github.com/tox-dev/toml-fmt/pull/581) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#581](https://github.com/tox-dev/toml-fmt/pull/581) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. 🎉 Merged PR [#4736](https://github.com/tox-dev/tox/pull/4736) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#4729](https://github.com/tox-dev/tox/pull/4729) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#344](https://github.com/tox-dev/devpi-process/pull/344) in
+   [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+1. ℹ️ Labeled PR [#245](https://github.com/tox-dev/pre-commit-uv/pull/245) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. ℹ️ Labeled PR [#3826](https://github.com/pypa/virtualenv/pull/3826) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
