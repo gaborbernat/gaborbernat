@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#312](https://github.com/tox-dev/python-discovery/pull/312) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-2. 💪 Opened PR [#312](https://github.com/tox-dev/python-discovery/pull/312) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-3. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-4. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-5. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-6. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-7. 💪 Opened PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-8. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
-9. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
-10. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+
+1. ℹ️ Labeled PR [#312](https://github.com/tox-dev/python-discovery/pull/312) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 💪 Opened PR [#312](https://github.com/tox-dev/python-discovery/pull/312) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 💪 Opened PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in
+   [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+1. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in
+   [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+1. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in
+   [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
