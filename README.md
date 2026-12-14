@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-2. 🎉 Merged PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-3. 🔒 Closed issue [#473](https://github.com/tox-dev/tox-uv/issues/473) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-4. 🎉 Merged PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-5. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
-6. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
-7. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-8. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-9. 💪 Opened PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-10. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
+1. 🎉 Merged PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🔒 Closed issue [#473](https://github.com/tox-dev/tox-uv/issues/473) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. 🎉 Merged PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 💪 Opened PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
