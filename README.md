@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
-3. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-4. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-5. 💪 Opened PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-6. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. 💪 Opened PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. 🎉 Merged PR [#2622](https://github.com/tox-dev/turbohtml/pull/2622) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-9. ℹ️ Labeled PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-10. 💪 Opened PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 💪 Opened PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#2622](https://github.com/tox-dev/turbohtml/pull/2622) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. 💪 Opened PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
