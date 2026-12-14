@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 💪 Opened PR [#154](https://github.com/konewka17/timeline_card/pull/154) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#153](https://github.com/konewka17/timeline_card/pull/153) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#152](https://github.com/konewka17/timeline_card/pull/152) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#151](https://github.com/konewka17/timeline_card/pull/151) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#150](https://github.com/konewka17/timeline_card/pull/150) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#149](https://github.com/konewka17/timeline_card/pull/149) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#148](https://github.com/konewka17/timeline_card/pull/148) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#147](https://github.com/konewka17/timeline_card/pull/147) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#146](https://github.com/konewka17/timeline_card/pull/146) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#145](https://github.com/konewka17/timeline_card/pull/145) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-
+1. 🎉 Merged PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+2. 💪 Opened PR [#154](https://github.com/konewka17/timeline_card/pull/154) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+3. 💪 Opened PR [#153](https://github.com/konewka17/timeline_card/pull/153) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+4. 💪 Opened PR [#152](https://github.com/konewka17/timeline_card/pull/152) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+5. 💪 Opened PR [#151](https://github.com/konewka17/timeline_card/pull/151) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+6. 💪 Opened PR [#150](https://github.com/konewka17/timeline_card/pull/150) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+7. 💪 Opened PR [#149](https://github.com/konewka17/timeline_card/pull/149) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+8. 💪 Opened PR [#148](https://github.com/konewka17/timeline_card/pull/148) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+9. 💪 Opened PR [#147](https://github.com/konewka17/timeline_card/pull/147) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+10. 💪 Opened PR [#146](https://github.com/konewka17/timeline_card/pull/146) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
