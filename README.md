@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
-2. 🎉 Merged PR [#382](https://github.com/pytest-dev/pytest-env/pull/382) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
-3. ℹ️ Labeled PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
-4. 💪 Opened PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
-5. 🎉 Merged PR [#582](https://github.com/tox-dev/toml-fmt/pull/582) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-6. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-7. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-8. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-9. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-10. 💪 Opened PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+
+1. 🎉 Merged PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in
+   [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
+1. 🎉 Merged PR [#382](https://github.com/pytest-dev/pytest-env/pull/382) in
+   [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+1. ℹ️ Labeled PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in
+   [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
+1. 💪 Opened PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in
+   [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
+1. 🎉 Merged PR [#582](https://github.com/tox-dev/toml-fmt/pull/582) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+1. 💪 Opened PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in
+   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
