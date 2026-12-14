@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-2. 💪 Opened PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-3. 🎉 Merged PR [#2622](https://github.com/tox-dev/turbohtml/pull/2622) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-4. ℹ️ Labeled PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-5. 💪 Opened PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-6. 🎉 Merged PR [#2456](https://github.com/tox-dev/peryx/pull/2456) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-7. 🎉 Merged PR [#322](https://github.com/tox-dev/PyVenvManage/pull/322) in [tox-dev/PyVenvManage](https://github.com/tox-dev/PyVenvManage)
-8. 🎉 Merged PR [#445](https://github.com/tox-dev/tox-ini-fmt/pull/445) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-9. 🎉 Merged PR [#339](https://github.com/gaborbernat/bump-deps-index/pull/339) in [gaborbernat/bump-deps-index](https://github.com/gaborbernat/bump-deps-index)
-10. 🎉 Merged PR [#472](https://github.com/tox-dev/tox-uv/pull/472) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+
+1. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#2622](https://github.com/tox-dev/turbohtml/pull/2622) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. 💪 Opened PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. 🎉 Merged PR [#2456](https://github.com/tox-dev/peryx/pull/2456) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+1. 🎉 Merged PR [#322](https://github.com/tox-dev/PyVenvManage/pull/322) in
+   [tox-dev/PyVenvManage](https://github.com/tox-dev/PyVenvManage)
+1. 🎉 Merged PR [#445](https://github.com/tox-dev/tox-ini-fmt/pull/445) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. 🎉 Merged PR [#339](https://github.com/gaborbernat/bump-deps-index/pull/339) in
+   [gaborbernat/bump-deps-index](https://github.com/gaborbernat/bump-deps-index)
+1. 🎉 Merged PR [#472](https://github.com/tox-dev/tox-uv/pull/472) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
