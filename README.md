@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-2. 🎉 Merged PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-3. 🗣 Commented on [#150](https://github.com/konewka17/timeline_card/pull/150#issuecomment-7712661083) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-4. 💪 Opened PR [#28](https://github.com/sqlalchemyorg/sphinx-paramlinks/pull/28) in [sqlalchemyorg/sphinx-paramlinks](https://github.com/sqlalchemyorg/sphinx-paramlinks)
-5. 🗣 Commented on [#145](https://github.com/konewka17/timeline_card/pull/145#issuecomment-7712659515) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-6. ❌ Closed PR [#154](https://github.com/konewka17/timeline_card/pull/154) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-7. 🗣 Commented on [#154](https://github.com/konewka17/timeline_card/pull/154#issuecomment-7712664349) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-8. ❌ Closed PR [#153](https://github.com/konewka17/timeline_card/pull/153) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-9. 🗣 Commented on [#153](https://github.com/konewka17/timeline_card/pull/153#issuecomment-7712663531) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-10. ❌ Closed PR [#152](https://github.com/konewka17/timeline_card/pull/152) in [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+
+1. 💪 Opened PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 🎉 Merged PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🗣 Commented on [#150](https://github.com/konewka17/timeline_card/pull/150#issuecomment-7712661083) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+1. 💪 Opened PR [#28](https://github.com/sqlalchemyorg/sphinx-paramlinks/pull/28) in
+   [sqlalchemyorg/sphinx-paramlinks](https://github.com/sqlalchemyorg/sphinx-paramlinks)
+1. 🗣 Commented on [#145](https://github.com/konewka17/timeline_card/pull/145#issuecomment-7712659515) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+1. ❌ Closed PR [#154](https://github.com/konewka17/timeline_card/pull/154) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+1. 🗣 Commented on [#154](https://github.com/konewka17/timeline_card/pull/154#issuecomment-7712664349) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+1. ❌ Closed PR [#153](https://github.com/konewka17/timeline_card/pull/153) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+1. 🗣 Commented on [#153](https://github.com/konewka17/timeline_card/pull/153#issuecomment-7712663531) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+1. ❌ Closed PR [#152](https://github.com/konewka17/timeline_card/pull/152) in
+   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
