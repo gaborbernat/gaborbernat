@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🎉 Merged PR [#28](https://github.com/sqlalchemyorg/sphinx-paramlinks/pull/28) in
-   [sqlalchemyorg/sphinx-paramlinks](https://github.com/sqlalchemyorg/sphinx-paramlinks)
-1. ℹ️ Labeled PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 💪 Opened PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. ℹ️ Labeled PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. 💪 Opened PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. 🎉 Merged PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🗣 Commented on [#150](https://github.com/konewka17/timeline_card/pull/150#issuecomment-7712661083) in
-   [konewka17/timeline_card](https://github.com/konewka17/timeline_card)
-1. 💪 Opened PR [#28](https://github.com/sqlalchemyorg/sphinx-paramlinks/pull/28) in
-   [sqlalchemyorg/sphinx-paramlinks](https://github.com/sqlalchemyorg/sphinx-paramlinks)
-
+1. ℹ️ Labeled PR [#2765](https://github.com/pypa/pipx/pull/2765) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#4756](https://github.com/tox-dev/tox/pull/4756) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. 🎉 Merged PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+4. 🎉 Merged PR [#28](https://github.com/sqlalchemyorg/sphinx-paramlinks/pull/28) in [sqlalchemyorg/sphinx-paramlinks](https://github.com/sqlalchemyorg/sphinx-paramlinks)
+5. ℹ️ Labeled PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+6. 💪 Opened PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+7. ℹ️ Labeled PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+8. ℹ️ Labeled PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+9. 💪 Opened PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+10. 🎉 Merged PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
