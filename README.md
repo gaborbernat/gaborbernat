@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#4732](https://github.com/tox-dev/tox/pull/4732) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#1209](https://github.com/tox-dev/filelock/pull/1209) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#4734](https://github.com/tox-dev/tox/pull/4734) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#581](https://github.com/tox-dev/toml-fmt/pull/581) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-1. ℹ️ Labeled PR [#581](https://github.com/tox-dev/toml-fmt/pull/581) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-1. 🎉 Merged PR [#4736](https://github.com/tox-dev/tox/pull/4736) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4729](https://github.com/tox-dev/tox/pull/4729) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#344](https://github.com/tox-dev/devpi-process/pull/344) in
-   [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
-1. ℹ️ Labeled PR [#245](https://github.com/tox-dev/pre-commit-uv/pull/245) in
-   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-1. ℹ️ Labeled PR [#3826](https://github.com/pypa/virtualenv/pull/3826) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-
+1. 🎉 Merged PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
+2. 🎉 Merged PR [#382](https://github.com/pytest-dev/pytest-env/pull/382) in [pytest-dev/pytest-env](https://github.com/pytest-dev/pytest-env)
+3. ℹ️ Labeled PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
+4. 💪 Opened PR [#135](https://github.com/gaborbernat/bernat-tech/pull/135) in [gaborbernat/bernat-tech](https://github.com/gaborbernat/bernat-tech)
+5. 🎉 Merged PR [#582](https://github.com/tox-dev/toml-fmt/pull/582) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+6. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+7. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+8. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+9. ℹ️ Labeled PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
+10. 💪 Opened PR [#93](https://github.com/tox-dev/github-workflows/pull/93) in [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
