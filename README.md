@@ -37,26 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#475](https://github.com/tox-dev/tox-uv/pull/475) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. 🎉 Merged PR [#75](https://github.com/pypa/get-virtualenv/pull/75) in
-   [pypa/get-virtualenv](https://github.com/pypa/get-virtualenv)
-1. 🎉 Merged PR [#2625](https://github.com/tox-dev/turbohtml/pull/2625) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#396](https://github.com/tox-dev/pyproject-api/pull/396) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. 🎉 Merged PR [#2624](https://github.com/tox-dev/turbohtml/pull/2624) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2625](https://github.com/tox-dev/turbohtml/pull/2625) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2625](https://github.com/tox-dev/turbohtml/pull/2625) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2625](https://github.com/tox-dev/turbohtml/pull/2625) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#2625](https://github.com/tox-dev/turbohtml/pull/2625) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2763](https://github.com/pypa/pipx/pull/2763) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#312](https://github.com/tox-dev/python-discovery/pull/312) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+2. 💪 Opened PR [#312](https://github.com/tox-dev/python-discovery/pull/312) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+3. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+4. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+5. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+6. ℹ️ Labeled PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+7. 💪 Opened PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+8. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+9. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+10. ℹ️ Labeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
