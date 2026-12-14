@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 🔒 Closed issue [#473](https://github.com/tox-dev/tox-uv/issues/473) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. 🎉 Merged PR [#474](https://github.com/tox-dev/tox-uv/pull/474) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4752](https://github.com/tox-dev/tox/pull/4752) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. 💪 Opened PR [#3832](https://github.com/pypa/virtualenv/pull/3832) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#1213](https://github.com/tox-dev/filelock/pull/1213) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. ℹ️ Labeled PR [#12](https://github.com/tox-dev/tox-pre-commit/pull/12) in [tox-dev/tox-pre-commit](https://github.com/tox-dev/tox-pre-commit)
+2. 💪 Opened PR [#12](https://github.com/tox-dev/tox-pre-commit/pull/12) in [tox-dev/tox-pre-commit](https://github.com/tox-dev/tox-pre-commit)
+3. ℹ️ Labeled PR [#1214](https://github.com/tox-dev/filelock/pull/1214) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+4. ℹ️ Labeled PR [#1214](https://github.com/tox-dev/filelock/pull/1214) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+5. ℹ️ Labeled PR [#1214](https://github.com/tox-dev/filelock/pull/1214) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. 💪 Opened PR [#1214](https://github.com/tox-dev/filelock/pull/1214) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+7. ℹ️ Labeled PR [#2457](https://github.com/tox-dev/peryx/pull/2457) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+8. ℹ️ Labeled PR [#2457](https://github.com/tox-dev/peryx/pull/2457) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+9. ℹ️ Labeled PR [#2457](https://github.com/tox-dev/peryx/pull/2457) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+10. ℹ️ Labeled PR [#2457](https://github.com/tox-dev/peryx/pull/2457) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
