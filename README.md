@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#4760](https://github.com/tox-dev/tox/pull/4760) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-3. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-4. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-5. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-6. 💪 Opened PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-7. 🎉 Merged PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-8. ℹ️ Labeled PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-9. 💪 Opened PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-10. 🎉 Merged PR [#584](https://github.com/tox-dev/toml-fmt/pull/584) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 💪 Opened PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. 🎉 Merged PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. ℹ️ Labeled PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. 💪 Opened PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+1. 🎉 Merged PR [#584](https://github.com/tox-dev/toml-fmt/pull/584) in
+   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
