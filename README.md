@@ -37,26 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2765](https://github.com/pypa/pipx/pull/2765) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4756](https://github.com/tox-dev/tox/pull/4756) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🎉 Merged PR [#28](https://github.com/sqlalchemyorg/sphinx-paramlinks/pull/28) in
-   [sqlalchemyorg/sphinx-paramlinks](https://github.com/sqlalchemyorg/sphinx-paramlinks)
-1. ℹ️ Labeled PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 💪 Opened PR [#51](https://github.com/tox-dev/python-sbom/pull/51) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. ℹ️ Labeled PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. 💪 Opened PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. 🎉 Merged PR [#311](https://github.com/tox-dev/python-discovery/pull/311) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-
+1. 🎉 Merged PR [#249](https://github.com/tox-dev/pre-commit-uv/pull/249) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+2. 🎉 Merged PR [#372](https://github.com/tox-dev/tox-gh/pull/372) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+3. 💪 Opened PR [#216](https://github.com/gaborbernat/simplint/pull/216) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+4. 🎉 Merged PR [#89](https://github.com/tox-dev/mdformat-zola/pull/89) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+5. 🎉 Merged PR [#433](https://github.com/tox-dev/sphinx-argparse-cli/pull/433) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+6. 🎉 Merged PR [#397](https://github.com/tox-dev/pyproject-api/pull/397) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+7. 🎉 Merged PR [#447](https://github.com/tox-dev/tox-ini-fmt/pull/447) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+8. 🎉 Merged PR [#346](https://github.com/tox-dev/devpi-process/pull/346) in [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+9. 🎉 Merged PR [#52](https://github.com/tox-dev/python-sbom/pull/52) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+10. 🎉 Merged PR [#340](https://github.com/gaborbernat/bump-deps-index/pull/340) in [gaborbernat/bump-deps-index](https://github.com/gaborbernat/bump-deps-index)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
