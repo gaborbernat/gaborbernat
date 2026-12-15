@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#249](https://github.com/tox-dev/pre-commit-uv/pull/249) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-2. 🎉 Merged PR [#372](https://github.com/tox-dev/tox-gh/pull/372) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
-3. 💪 Opened PR [#216](https://github.com/gaborbernat/simplint/pull/216) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-4. 🎉 Merged PR [#89](https://github.com/tox-dev/mdformat-zola/pull/89) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
-5. 🎉 Merged PR [#433](https://github.com/tox-dev/sphinx-argparse-cli/pull/433) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-6. 🎉 Merged PR [#397](https://github.com/tox-dev/pyproject-api/pull/397) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-7. 🎉 Merged PR [#447](https://github.com/tox-dev/tox-ini-fmt/pull/447) in [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
-8. 🎉 Merged PR [#346](https://github.com/tox-dev/devpi-process/pull/346) in [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
-9. 🎉 Merged PR [#52](https://github.com/tox-dev/python-sbom/pull/52) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-10. 🎉 Merged PR [#340](https://github.com/gaborbernat/bump-deps-index/pull/340) in [gaborbernat/bump-deps-index](https://github.com/gaborbernat/bump-deps-index)
+
+1. 🎉 Merged PR [#249](https://github.com/tox-dev/pre-commit-uv/pull/249) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. 🎉 Merged PR [#372](https://github.com/tox-dev/tox-gh/pull/372) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+1. 💪 Opened PR [#216](https://github.com/gaborbernat/simplint/pull/216) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. 🎉 Merged PR [#89](https://github.com/tox-dev/mdformat-zola/pull/89) in
+   [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+1. 🎉 Merged PR [#433](https://github.com/tox-dev/sphinx-argparse-cli/pull/433) in
+   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+1. 🎉 Merged PR [#397](https://github.com/tox-dev/pyproject-api/pull/397) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. 🎉 Merged PR [#447](https://github.com/tox-dev/tox-ini-fmt/pull/447) in
+   [tox-dev/tox-ini-fmt](https://github.com/tox-dev/tox-ini-fmt)
+1. 🎉 Merged PR [#346](https://github.com/tox-dev/devpi-process/pull/346) in
+   [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+1. 🎉 Merged PR [#52](https://github.com/tox-dev/python-sbom/pull/52) in
+   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+1. 🎉 Merged PR [#340](https://github.com/gaborbernat/bump-deps-index/pull/340) in
+   [gaborbernat/bump-deps-index](https://github.com/gaborbernat/bump-deps-index)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
