@@ -37,16 +37,21 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ❌ Closed PR [#2770](https://github.com/pypa/pipx/pull/2770) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🎉 Merged PR [#2762](https://github.com/pypa/pipx/pull/2762) in [pypa/pipx](https://github.com/pypa/pipx)
-3. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-4. 🎉 Merged PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-5. ℹ️ Labeled PR [#4761](https://github.com/tox-dev/tox/pull/4761) in [tox-dev/tox](https://github.com/tox-dev/tox)
-6. 🎉 Merged PR [#16764](https://github.com/google/oss-fuzz/pull/16764) in [google/oss-fuzz](https://github.com/google/oss-fuzz)
-7. ℹ️ Labeled PR [#2769](https://github.com/pypa/pipx/pull/2769) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ℹ️ Labeled PR [#4762](https://github.com/tox-dev/tox/pull/4762) in [tox-dev/tox](https://github.com/tox-dev/tox)
-9. ℹ️ Labeled PR [#2770](https://github.com/pypa/pipx/pull/2770) in [pypa/pipx](https://github.com/pypa/pipx)
-10. ℹ️ Labeled PR [#4760](https://github.com/tox-dev/tox/pull/4760) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#2762](https://github.com/pypa/pipx/pull/2762) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 🎉 Merged PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
+   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
+1. ℹ️ Labeled PR [#4761](https://github.com/tox-dev/tox/pull/4761) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#16764](https://github.com/google/oss-fuzz/pull/16764) in
+   [google/oss-fuzz](https://github.com/google/oss-fuzz)
+1. ℹ️ Labeled PR [#2769](https://github.com/pypa/pipx/pull/2769) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#4762](https://github.com/tox-dev/tox/pull/4762) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#2770](https://github.com/pypa/pipx/pull/2770) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#4760](https://github.com/tox-dev/tox/pull/4760) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
