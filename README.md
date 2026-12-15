@@ -37,21 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2774](https://github.com/pypa/pipx/pull/2774) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ❌ Closed PR [#2770](https://github.com/pypa/pipx/pull/2770) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2762](https://github.com/pypa/pipx/pull/2762) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-route-timeline/pull/1) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. 🎉 Merged PR [#1007](https://github.com/tox-dev/pipdeptree/pull/1007) in
-   [tox-dev/pipdeptree](https://github.com/tox-dev/pipdeptree)
-1. ℹ️ Labeled PR [#4761](https://github.com/tox-dev/tox/pull/4761) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#16764](https://github.com/google/oss-fuzz/pull/16764) in
-   [google/oss-fuzz](https://github.com/google/oss-fuzz)
-1. ℹ️ Labeled PR [#2769](https://github.com/pypa/pipx/pull/2769) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4762](https://github.com/tox-dev/tox/pull/4762) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#2770](https://github.com/pypa/pipx/pull/2770) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#3](https://github.com/gaborbernat/ha-route-timeline/pull/3) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+2. ℹ️ Labeled PR [#3](https://github.com/gaborbernat/ha-route-timeline/pull/3) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+3. ℹ️ Labeled PR [#3](https://github.com/gaborbernat/ha-route-timeline/pull/3) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+4. 💪 Opened PR [#3](https://github.com/gaborbernat/ha-route-timeline/pull/3) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+5. ℹ️ Labeled PR [#3](https://github.com/gaborbernat/ha-route-timeline/pull/3) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+6. ℹ️ Labeled PR [#2](https://github.com/gaborbernat/ha-route-timeline/pull/2) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+7. ℹ️ Labeled PR [#2](https://github.com/gaborbernat/ha-route-timeline/pull/2) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+8. ℹ️ Labeled PR [#2](https://github.com/gaborbernat/ha-route-timeline/pull/2) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+9. 💪 Opened PR [#2](https://github.com/gaborbernat/ha-route-timeline/pull/2) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+10. ℹ️ Labeled PR [#2](https://github.com/gaborbernat/ha-route-timeline/pull/2) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
