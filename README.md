@@ -37,22 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#2462](https://github.com/tox-dev/peryx/pull/2462) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. 🗣 Commented on [#2461](https://github.com/tox-dev/peryx/pull/2461#issuecomment-7719587216) in
-   [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. ❌ Closed PR [#2461](https://github.com/tox-dev/peryx/pull/2461) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. 🎉 Merged PR [#4757](https://github.com/tox-dev/tox/pull/4757) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#2462](https://github.com/tox-dev/peryx/pull/2462) in
-   [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. 💪 Opened PR [#2462](https://github.com/tox-dev/peryx/pull/2462) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. ℹ️ Labeled PR [#2461](https://github.com/tox-dev/peryx/pull/2461) in
-   [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. 💪 Opened PR [#2461](https://github.com/tox-dev/peryx/pull/2461) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-1. 🎉 Merged PR [#2626](https://github.com/tox-dev/turbohtml/pull/2626) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#2460](https://github.com/tox-dev/peryx/pull/2460) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
-
+1. ℹ️ Labeled PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+2. 💪 Opened PR [#585](https://github.com/tox-dev/toml-fmt/pull/585) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+3. 🎉 Merged PR [#584](https://github.com/tox-dev/toml-fmt/pull/584) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+4. 🎉 Merged PR [#2462](https://github.com/tox-dev/peryx/pull/2462) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+5. 🗣 Commented on [#2461](https://github.com/tox-dev/peryx/pull/2461#issuecomment-7719587216) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+6. ❌ Closed PR [#2461](https://github.com/tox-dev/peryx/pull/2461) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+7. 🎉 Merged PR [#4757](https://github.com/tox-dev/tox/pull/4757) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Labeled PR [#2462](https://github.com/tox-dev/peryx/pull/2462) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+9. 💪 Opened PR [#2462](https://github.com/tox-dev/peryx/pull/2462) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+10. ℹ️ Labeled PR [#2461](https://github.com/tox-dev/peryx/pull/2461) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
