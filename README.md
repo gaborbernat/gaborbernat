@@ -37,23 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Unlabeled PR [#26](https://github.com/gaborbernat/ha-route-timeline/pull/26) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. ℹ️ Labeled PR [#26](https://github.com/gaborbernat/ha-route-timeline/pull/26) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. 💪 Opened PR [#26](https://github.com/gaborbernat/ha-route-timeline/pull/26) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-1. ℹ️ Labeled PR [#4765](https://github.com/tox-dev/tox/pull/4765) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#1220](https://github.com/tox-dev/filelock/pull/1220) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#3839](https://github.com/pypa/virtualenv/pull/3839) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#1168](https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1168) in
-   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-1. 🎉 Merged PR [#25](https://github.com/gaborbernat/ha-route-timeline/pull/25) in
-   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-
+1. 💪 Opened PR [#34](https://github.com/gaborbernat/ha-route-timeline/pull/34) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+2. 💪 Opened PR [#33](https://github.com/gaborbernat/ha-route-timeline/pull/33) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+3. 💪 Opened PR [#32](https://github.com/gaborbernat/ha-route-timeline/pull/32) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+4. 🎉 Merged PR [#28](https://github.com/gaborbernat/ha-route-timeline/pull/28) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+5. 💪 Opened PR [#31](https://github.com/gaborbernat/ha-route-timeline/pull/31) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+6. 🎉 Merged PR [#27](https://github.com/gaborbernat/ha-route-timeline/pull/27) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+7. ℹ️ Labeled PR [#4766](https://github.com/tox-dev/tox/pull/4766) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. 💪 Opened PR [#30](https://github.com/gaborbernat/ha-route-timeline/pull/30) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+9. 💪 Opened PR [#29](https://github.com/gaborbernat/ha-route-timeline/pull/29) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+10. 💪 Opened PR [#28](https://github.com/gaborbernat/ha-route-timeline/pull/28) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
