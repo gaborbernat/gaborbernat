@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#59](https://github.com/gaborbernat/ha-route-timeline/pull/59) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-2. 🎉 Merged PR [#53](https://github.com/gaborbernat/ha-route-timeline/pull/53) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-3. ℹ️ Labeled PR [#2779](https://github.com/pypa/pipx/pull/2779) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ℹ️ Labeled PR [#3842](https://github.com/pypa/virtualenv/pull/3842) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-5. ℹ️ Labeled PR [#3843](https://github.com/pypa/virtualenv/pull/3843) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-6. ℹ️ Labeled PR [#3841](https://github.com/pypa/virtualenv/pull/3841) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-7. 🎉 Merged PR [#58](https://github.com/gaborbernat/ha-route-timeline/pull/58) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-8. 🎉 Merged PR [#57](https://github.com/gaborbernat/ha-route-timeline/pull/57) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-9. ℹ️ Labeled PR [#58](https://github.com/gaborbernat/ha-route-timeline/pull/58) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-10. 💪 Opened PR [#58](https://github.com/gaborbernat/ha-route-timeline/pull/58) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+
+1. 💪 Opened PR [#59](https://github.com/gaborbernat/ha-route-timeline/pull/59) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 🎉 Merged PR [#53](https://github.com/gaborbernat/ha-route-timeline/pull/53) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#2779](https://github.com/pypa/pipx/pull/2779) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#3842](https://github.com/pypa/virtualenv/pull/3842) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3843](https://github.com/pypa/virtualenv/pull/3843) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3841](https://github.com/pypa/virtualenv/pull/3841) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#58](https://github.com/gaborbernat/ha-route-timeline/pull/58) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 🎉 Merged PR [#57](https://github.com/gaborbernat/ha-route-timeline/pull/57) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#58](https://github.com/gaborbernat/ha-route-timeline/pull/58) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 💪 Opened PR [#58](https://github.com/gaborbernat/ha-route-timeline/pull/58) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
