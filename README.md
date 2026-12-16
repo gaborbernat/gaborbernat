@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-2. 🎉 Merged PR [#52](https://github.com/gaborbernat/ha-route-timeline/pull/52) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-3. 💪 Opened PR [#56](https://github.com/gaborbernat/ha-route-timeline/pull/56) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-4. ℹ️ Labeled PR [#56](https://github.com/gaborbernat/ha-route-timeline/pull/56) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-5. ℹ️ Unlabeled PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-6. ℹ️ Labeled PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-7. 💪 Opened PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-8. 💪 Opened PR [#54](https://github.com/gaborbernat/ha-route-timeline/pull/54) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-9. 💪 Opened PR [#53](https://github.com/gaborbernat/ha-route-timeline/pull/53) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-10. ℹ️ Labeled PR [#52](https://github.com/gaborbernat/ha-route-timeline/pull/52) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+
+1. 🎉 Merged PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 🎉 Merged PR [#52](https://github.com/gaborbernat/ha-route-timeline/pull/52) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 💪 Opened PR [#56](https://github.com/gaborbernat/ha-route-timeline/pull/56) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#56](https://github.com/gaborbernat/ha-route-timeline/pull/56) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Unlabeled PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 💪 Opened PR [#55](https://github.com/gaborbernat/ha-route-timeline/pull/55) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 💪 Opened PR [#54](https://github.com/gaborbernat/ha-route-timeline/pull/54) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 💪 Opened PR [#53](https://github.com/gaborbernat/ha-route-timeline/pull/53) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#52](https://github.com/gaborbernat/ha-route-timeline/pull/52) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
