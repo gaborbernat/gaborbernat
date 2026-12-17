@@ -37,16 +37,26 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#219](https://github.com/gaborbernat/simplint/pull/219) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-2. 💪 Opened PR [#219](https://github.com/gaborbernat/simplint/pull/219) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
-3. ℹ️ Labeled PR [#2785](https://github.com/pypa/pipx/pull/2785) in [pypa/pipx](https://github.com/pypa/pipx)
-4. 💪 Opened PR [#2785](https://github.com/pypa/pipx/pull/2785) in [pypa/pipx](https://github.com/pypa/pipx)
-5. 🗣 Commented on [#2631](https://github.com/tox-dev/turbohtml/pull/2631#issuecomment-7820128818) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-6. ❌ Closed PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. ℹ️ Unlabeled PR [#95](https://github.com/gaborbernat/mdformat-hugo/pull/95) in [gaborbernat/mdformat-hugo](https://github.com/gaborbernat/mdformat-hugo)
-8. ℹ️ Unlabeled PR [#183](https://github.com/tox-dev/xml-fmt/pull/183) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
-9. ℹ️ Labeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-10. ℹ️ Unlabeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+
+1. ℹ️ Labeled PR [#219](https://github.com/gaborbernat/simplint/pull/219) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. 💪 Opened PR [#219](https://github.com/gaborbernat/simplint/pull/219) in
+   [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+1. ℹ️ Labeled PR [#2785](https://github.com/pypa/pipx/pull/2785) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 💪 Opened PR [#2785](https://github.com/pypa/pipx/pull/2785) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🗣 Commented on [#2631](https://github.com/tox-dev/turbohtml/pull/2631#issuecomment-7820128818) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ❌ Closed PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#95](https://github.com/gaborbernat/mdformat-hugo/pull/95) in
+   [gaborbernat/mdformat-hugo](https://github.com/gaborbernat/mdformat-hugo)
+1. ℹ️ Unlabeled PR [#183](https://github.com/tox-dev/xml-fmt/pull/183) in
+   [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+1. ℹ️ Labeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+1. ℹ️ Unlabeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in
+   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
