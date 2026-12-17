@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🔒 Closed issue [#2782](https://github.com/pypa/pipx/issues/2782) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2764](https://github.com/pypa/pipx/issues/2764) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2777](https://github.com/pypa/pipx/issues/2777) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2780](https://github.com/pypa/pipx/issues/2780) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#1224](https://github.com/tox-dev/filelock/issues/1224) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🔒 Closed issue [#56](https://github.com/tox-dev/python-sbom/issues/56) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🎉 Merged PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ❌ Closed PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🗣 Commented on [#57](https://github.com/tox-dev/python-sbom/pull/57#issuecomment-7817177427) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-
+1. 🎉 Merged PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+2. 🔒 Closed issue [#314](https://github.com/tox-dev/python-discovery/issues/314) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+3. 🔒 Closed issue [#2782](https://github.com/pypa/pipx/issues/2782) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 🔒 Closed issue [#2764](https://github.com/pypa/pipx/issues/2764) in [pypa/pipx](https://github.com/pypa/pipx)
+5. 🔒 Closed issue [#2777](https://github.com/pypa/pipx/issues/2777) in [pypa/pipx](https://github.com/pypa/pipx)
+6. 🔒 Closed issue [#2780](https://github.com/pypa/pipx/issues/2780) in [pypa/pipx](https://github.com/pypa/pipx)
+7. 🔒 Closed issue [#1224](https://github.com/tox-dev/filelock/issues/1224) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+8. 🔒 Closed issue [#56](https://github.com/tox-dev/python-sbom/issues/56) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+9. 🎉 Merged PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+10. ❌ Closed PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
