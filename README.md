@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🗣 Commented on [#2631](https://github.com/tox-dev/turbohtml/pull/2631#issuecomment-7820128818) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❌ Closed PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Unlabeled PR [#95](https://github.com/gaborbernat/mdformat-hugo/pull/95) in
-   [gaborbernat/mdformat-hugo](https://github.com/gaborbernat/mdformat-hugo)
-1. ℹ️ Unlabeled PR [#183](https://github.com/tox-dev/xml-fmt/pull/183) in
-   [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
-1. ℹ️ Labeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in
-   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-1. ℹ️ Unlabeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in
-   [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
-1. ℹ️ Unlabeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in
-   [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
-1. ℹ️ Unlabeled PR [#328](https://github.com/pytest-dev/pytest-print/pull/328) in
-   [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
-1. 🎉 Merged PR [#1226](https://github.com/tox-dev/filelock/pull/1226) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. 🗣 Commented on [#2631](https://github.com/tox-dev/turbohtml/pull/2631#issuecomment-7820128818) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. ❌ Closed PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. ℹ️ Unlabeled PR [#95](https://github.com/gaborbernat/mdformat-hugo/pull/95) in [gaborbernat/mdformat-hugo](https://github.com/gaborbernat/mdformat-hugo)
+4. ℹ️ Unlabeled PR [#183](https://github.com/tox-dev/xml-fmt/pull/183) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+5. ℹ️ Labeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+6. ℹ️ Unlabeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+7. ℹ️ Unlabeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+8. ℹ️ Unlabeled PR [#328](https://github.com/pytest-dev/pytest-print/pull/328) in [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
+9. 🎉 Merged PR [#1226](https://github.com/tox-dev/filelock/pull/1226) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. ℹ️ Labeled PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
