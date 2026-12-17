@@ -37,27 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 💪 Opened PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#103](https://github.com/quotaline/quotaline/pull/103) in
-   [quotaline/quotaline](https://github.com/quotaline/quotaline)
-1. 💪 Opened PR [#1](https://github.com/gaborbernat/ha-google-places/pull/1) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. ℹ️ Labeled PR [#2783](https://github.com/pypa/pipx/pull/2783) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#1225](https://github.com/tox-dev/filelock/pull/1225) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1226](https://github.com/tox-dev/filelock/pull/1226) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#1226](https://github.com/tox-dev/filelock/pull/1226) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. 🚀 Published release [v0.3.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.3.0) in [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
+2. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-google-places/pull/1) in [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
+3. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. 💪 Opened PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. ℹ️ Labeled PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+9. 💪 Opened PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+10. ℹ️ Labeled PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
