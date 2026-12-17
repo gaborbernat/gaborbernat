@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ❌ Closed PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🗣 Commented on [#57](https://github.com/tox-dev/python-sbom/pull/57#issuecomment-7817177427) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🚀 Published release [v0.3.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.3.0) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-google-places/pull/1) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. 🔒 Closed issue [#2782](https://github.com/pypa/pipx/issues/2782) in [pypa/pipx](https://github.com/pypa/pipx)
+2. 🔒 Closed issue [#2764](https://github.com/pypa/pipx/issues/2764) in [pypa/pipx](https://github.com/pypa/pipx)
+3. 🔒 Closed issue [#2777](https://github.com/pypa/pipx/issues/2777) in [pypa/pipx](https://github.com/pypa/pipx)
+4. 🔒 Closed issue [#2780](https://github.com/pypa/pipx/issues/2780) in [pypa/pipx](https://github.com/pypa/pipx)
+5. 🔒 Closed issue [#1224](https://github.com/tox-dev/filelock/issues/1224) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. 🔒 Closed issue [#56](https://github.com/tox-dev/python-sbom/issues/56) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+7. 🎉 Merged PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+8. ❌ Closed PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+9. 🗣 Commented on [#57](https://github.com/tox-dev/python-sbom/pull/57#issuecomment-7817177427) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+10. ℹ️ Labeled PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
