@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🚀 Published release [v0.3.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.3.0) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-google-places/pull/1) in
-   [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-
+1. ❌ Closed PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+2. 🗣 Commented on [#57](https://github.com/tox-dev/python-sbom/pull/57#issuecomment-7817177427) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+3. ℹ️ Labeled PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+4. 🚀 Published release [v0.3.0](https://github.com/gaborbernat/ha-google-places/releases/tag/v0.3.0) in [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
+5. 🎉 Merged PR [#1](https://github.com/gaborbernat/ha-google-places/pull/1) in [gaborbernat/ha-google-places](https://github.com/gaborbernat/ha-google-places)
+6. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. ℹ️ Labeled PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+10. 💪 Opened PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
