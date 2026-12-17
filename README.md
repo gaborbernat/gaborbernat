@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#317](https://github.com/tox-dev/python-discovery/pull/317) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🔒 Closed issue [#314](https://github.com/tox-dev/python-discovery/issues/314) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 🔒 Closed issue [#2782](https://github.com/pypa/pipx/issues/2782) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2764](https://github.com/pypa/pipx/issues/2764) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2777](https://github.com/pypa/pipx/issues/2777) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#2780](https://github.com/pypa/pipx/issues/2780) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🔒 Closed issue [#1224](https://github.com/tox-dev/filelock/issues/1224) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🔒 Closed issue [#56](https://github.com/tox-dev/python-sbom/issues/56) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🎉 Merged PR [#55](https://github.com/tox-dev/python-sbom/pull/55) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ❌ Closed PR [#57](https://github.com/tox-dev/python-sbom/pull/57) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-
+1. ℹ️ Unlabeled PR [#95](https://github.com/gaborbernat/mdformat-hugo/pull/95) in [gaborbernat/mdformat-hugo](https://github.com/gaborbernat/mdformat-hugo)
+2. ℹ️ Unlabeled PR [#183](https://github.com/tox-dev/xml-fmt/pull/183) in [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
+3. ℹ️ Labeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+4. ℹ️ Unlabeled PR [#248](https://github.com/tox-dev/pre-commit-uv/pull/248) in [tox-dev/pre-commit-uv](https://github.com/tox-dev/pre-commit-uv)
+5. ℹ️ Unlabeled PR [#88](https://github.com/tox-dev/mdformat-zola/pull/88) in [tox-dev/mdformat-zola](https://github.com/tox-dev/mdformat-zola)
+6. ℹ️ Unlabeled PR [#328](https://github.com/pytest-dev/pytest-print/pull/328) in [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
+7. 🎉 Merged PR [#1226](https://github.com/tox-dev/filelock/pull/1226) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+8. ℹ️ Labeled PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. 💪 Opened PR [#2631](https://github.com/tox-dev/turbohtml/pull/2631) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+10. 🎉 Merged PR [#4769](https://github.com/tox-dev/tox/pull/4769) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
