@@ -37,26 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
 1. ℹ️ Labeled PR [#2787](https://github.com/pypa/pipx/pull/2787) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2787](https://github.com/pypa/pipx/pull/2787) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#482](https://github.com/tox-dev/tox-uv/pull/482) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#482](https://github.com/tox-dev/tox-uv/pull/482) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#318](https://github.com/tox-dev/python-discovery/pull/318) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. 💪 Opened PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in
-   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-1. ℹ️ Labeled PR [#786](https://github.com/tox-dev/platformdirs/pull/786) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ℹ️ Labeled PR [#481](https://github.com/tox-dev/tox-uv/pull/481) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#402](https://github.com/tox-dev/pyproject-api/pull/402) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-
+2. ℹ️ Labeled PR [#2787](https://github.com/pypa/pipx/pull/2787) in [pypa/pipx](https://github.com/pypa/pipx)
+3. ℹ️ Labeled PR [#482](https://github.com/tox-dev/tox-uv/pull/482) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+4. ℹ️ Labeled PR [#482](https://github.com/tox-dev/tox-uv/pull/482) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+5. ℹ️ Labeled PR [#318](https://github.com/tox-dev/python-discovery/pull/318) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+6. ℹ️ Labeled PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+7. 💪 Opened PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+8. ℹ️ Labeled PR [#786](https://github.com/tox-dev/platformdirs/pull/786) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+9. ℹ️ Labeled PR [#481](https://github.com/tox-dev/tox-uv/pull/481) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+10. ℹ️ Labeled PR [#402](https://github.com/tox-dev/pyproject-api/pull/402) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
