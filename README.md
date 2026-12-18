@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#318](https://github.com/tox-dev/python-discovery/pull/318) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-2. ℹ️ Labeled PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-3. 💪 Opened PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-4. ℹ️ Labeled PR [#786](https://github.com/tox-dev/platformdirs/pull/786) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-5. ℹ️ Labeled PR [#481](https://github.com/tox-dev/tox-uv/pull/481) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-6. ℹ️ Labeled PR [#402](https://github.com/tox-dev/pyproject-api/pull/402) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-7. ℹ️ Labeled PR [#4778](https://github.com/tox-dev/tox/pull/4778) in [tox-dev/tox](https://github.com/tox-dev/tox)
-8. 🎉 Merged PR [#65](https://github.com/gaborbernat/ha-route-timeline/pull/65) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-9. ℹ️ Labeled PR [#35](https://github.com/gaborbernat/dotfiles/pull/35) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-10. 💪 Opened PR [#35](https://github.com/gaborbernat/dotfiles/pull/35) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+
+1. ℹ️ Labeled PR [#318](https://github.com/tox-dev/python-discovery/pull/318) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 💪 Opened PR [#319](https://github.com/tox-dev/python-discovery/pull/319) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. ℹ️ Labeled PR [#786](https://github.com/tox-dev/platformdirs/pull/786) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#481](https://github.com/tox-dev/tox-uv/pull/481) in
+   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. ℹ️ Labeled PR [#402](https://github.com/tox-dev/pyproject-api/pull/402) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. ℹ️ Labeled PR [#4778](https://github.com/tox-dev/tox/pull/4778) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#65](https://github.com/gaborbernat/ha-route-timeline/pull/65) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#35](https://github.com/gaborbernat/dotfiles/pull/35) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. 💪 Opened PR [#35](https://github.com/gaborbernat/dotfiles/pull/35) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
