@@ -37,16 +37,23 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#62](https://github.com/gaborbernat/ha-route-timeline/pull/62) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-2. ℹ️ Labeled PR [#2633](https://github.com/tox-dev/turbohtml/pull/2633) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-3. 💪 Opened PR [#2633](https://github.com/tox-dev/turbohtml/pull/2633) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-4. 🔒 Closed issue [#1169](https://github.com/tox-dev/sphinx-autodoc-typehints/issues/1169) in [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-5. 🔒 Closed issue [#1167](https://github.com/tox-dev/sphinx-autodoc-typehints/issues/1167) in [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
-6. 🔒 Closed issue [#4773](https://github.com/tox-dev/tox/issues/4773) in [tox-dev/tox](https://github.com/tox-dev/tox)
-7. 🔒 Closed issue [#2784](https://github.com/pypa/pipx/issues/2784) in [pypa/pipx](https://github.com/pypa/pipx)
-8. 🎉 Merged PR [#2785](https://github.com/pypa/pipx/pull/2785) in [pypa/pipx](https://github.com/pypa/pipx)
-9. 🎉 Merged PR [#2786](https://github.com/pypa/pipx/pull/2786) in [pypa/pipx](https://github.com/pypa/pipx)
-10. 🎉 Merged PR [#2466](https://github.com/tox-dev/peryx/pull/2466) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+
+1. 💪 Opened PR [#62](https://github.com/gaborbernat/ha-route-timeline/pull/62) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. ℹ️ Labeled PR [#2633](https://github.com/tox-dev/turbohtml/pull/2633) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 💪 Opened PR [#2633](https://github.com/tox-dev/turbohtml/pull/2633) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#1169](https://github.com/tox-dev/sphinx-autodoc-typehints/issues/1169) in
+   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
+1. 🔒 Closed issue [#1167](https://github.com/tox-dev/sphinx-autodoc-typehints/issues/1167) in
+   [tox-dev/sphinx-autodoc-typehints](https://github.com/tox-dev/sphinx-autodoc-typehints)
+1. 🔒 Closed issue [#4773](https://github.com/tox-dev/tox/issues/4773) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🔒 Closed issue [#2784](https://github.com/pypa/pipx/issues/2784) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2785](https://github.com/pypa/pipx/pull/2785) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2786](https://github.com/pypa/pipx/pull/2786) in [pypa/pipx](https://github.com/pypa/pipx)
+1. 🎉 Merged PR [#2466](https://github.com/tox-dev/peryx/pull/2466) in [tox-dev/peryx](https://github.com/tox-dev/peryx)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
