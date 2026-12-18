@@ -37,16 +37,26 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#85](https://github.com/tox-dev/action-pre-commit-uv/pull/85) in [tox-dev/action-pre-commit-uv](https://github.com/tox-dev/action-pre-commit-uv)
-2. ℹ️ Labeled PR [#788](https://github.com/tox-dev/platformdirs/pull/788) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-3. ℹ️ Labeled PR [#788](https://github.com/tox-dev/platformdirs/pull/788) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-4. ℹ️ Labeled PR [#789](https://github.com/tox-dev/platformdirs/pull/789) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-5. ℹ️ Labeled PR [#789](https://github.com/tox-dev/platformdirs/pull/789) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-6. 🎉 Merged PR [#2636](https://github.com/tox-dev/turbohtml/pull/2636) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. 🔒 Closed issue [#2634](https://github.com/tox-dev/turbohtml/issues/2634) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-8. ℹ️ Labeled PR [#787](https://github.com/tox-dev/platformdirs/pull/787) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-9. ℹ️ Labeled PR [#4782](https://github.com/tox-dev/tox/pull/4782) in [tox-dev/tox](https://github.com/tox-dev/tox)
-10. ℹ️ Labeled PR [#4782](https://github.com/tox-dev/tox/pull/4782) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
+1. 🎉 Merged PR [#85](https://github.com/tox-dev/action-pre-commit-uv/pull/85) in
+   [tox-dev/action-pre-commit-uv](https://github.com/tox-dev/action-pre-commit-uv)
+1. ℹ️ Labeled PR [#788](https://github.com/tox-dev/platformdirs/pull/788) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#788](https://github.com/tox-dev/platformdirs/pull/788) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#789](https://github.com/tox-dev/platformdirs/pull/789) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#789](https://github.com/tox-dev/platformdirs/pull/789) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. 🎉 Merged PR [#2636](https://github.com/tox-dev/turbohtml/pull/2636) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2634](https://github.com/tox-dev/turbohtml/issues/2634) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#787](https://github.com/tox-dev/platformdirs/pull/787) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. ℹ️ Labeled PR [#4782](https://github.com/tox-dev/tox/pull/4782) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled PR [#4782](https://github.com/tox-dev/tox/pull/4782) in [tox-dev/tox](https://github.com/tox-dev/tox)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
