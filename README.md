@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-2. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-3. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-4. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-5. 💪 Opened PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
-6. 🔒 Closed issue [#2628](https://github.com/tox-dev/turbohtml/issues/2628) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. 🎉 Merged PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-8. 🎉 Merged PR [#2632](https://github.com/tox-dev/turbohtml/pull/2632) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-9. 🎉 Merged PR [#2633](https://github.com/tox-dev/turbohtml/pull/2633) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-10. 💪 Opened PR [#62](https://github.com/gaborbernat/ha-route-timeline/pull/62) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+
+1. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. ℹ️ Labeled PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 💪 Opened PR [#3844](https://github.com/pypa/virtualenv/pull/3844) in
+   [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🔒 Closed issue [#2628](https://github.com/tox-dev/turbohtml/issues/2628) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#2630](https://github.com/tox-dev/turbohtml/pull/2630) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#2632](https://github.com/tox-dev/turbohtml/pull/2632) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#2633](https://github.com/tox-dev/turbohtml/pull/2633) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 💪 Opened PR [#62](https://github.com/gaborbernat/ha-route-timeline/pull/62) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
