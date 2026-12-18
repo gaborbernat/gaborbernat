@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#2634](https://github.com/tox-dev/turbohtml/issues/2634) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-2. 🗣 Commented on [#2379](https://github.com/jupyter/nbconvert/issues/2379#issuecomment-7850281263) in [jupyter/nbconvert](https://github.com/jupyter/nbconvert)
-3. 🎉 Merged PR [#35](https://github.com/gaborbernat/dotfiles/pull/35) in [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
-4. ℹ️ Labeled PR [#403](https://github.com/tox-dev/pyproject-api/pull/403) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-5. ℹ️ Labeled PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-6. ℹ️ Labeled PR [#404](https://github.com/tox-dev/pyproject-api/pull/404) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-7. 🎉 Merged PR [#2788](https://github.com/pypa/pipx/pull/2788) in [pypa/pipx](https://github.com/pypa/pipx)
-8. ❌ Closed PR [#2557](https://github.com/microsoft/markitdown/pull/2557) in [microsoft/markitdown](https://github.com/microsoft/markitdown)
-9. ℹ️ Labeled PR [#1229](https://github.com/tox-dev/filelock/pull/1229) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-10. ℹ️ Labeled PR [#1229](https://github.com/tox-dev/filelock/pull/1229) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
+1. ℹ️ Assigned issue [#2634](https://github.com/tox-dev/turbohtml/issues/2634) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🗣 Commented on [#2379](https://github.com/jupyter/nbconvert/issues/2379#issuecomment-7850281263) in
+   [jupyter/nbconvert](https://github.com/jupyter/nbconvert)
+1. 🎉 Merged PR [#35](https://github.com/gaborbernat/dotfiles/pull/35) in
+   [gaborbernat/dotfiles](https://github.com/gaborbernat/dotfiles)
+1. ℹ️ Labeled PR [#403](https://github.com/tox-dev/pyproject-api/pull/403) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. ℹ️ Labeled PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. ℹ️ Labeled PR [#404](https://github.com/tox-dev/pyproject-api/pull/404) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. 🎉 Merged PR [#2788](https://github.com/pypa/pipx/pull/2788) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#2557](https://github.com/microsoft/markitdown/pull/2557) in
+   [microsoft/markitdown](https://github.com/microsoft/markitdown)
+1. ℹ️ Labeled PR [#1229](https://github.com/tox-dev/filelock/pull/1229) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1229](https://github.com/tox-dev/filelock/pull/1229) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
