@@ -37,16 +37,25 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ℹ️ Labeled PR [#4788](https://github.com/tox-dev/tox/pull/4788) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. ℹ️ Labeled PR [#4787](https://github.com/tox-dev/tox/pull/4787) in [tox-dev/tox](https://github.com/tox-dev/tox)
-3. ℹ️ Labeled issue [#2825](https://github.com/tox-dev/turbohtml/issues/2825) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-4. ❗ Opened issue [#2825](https://github.com/tox-dev/turbohtml/issues/2825) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-5. ℹ️ Labeled PR [#4786](https://github.com/tox-dev/tox/pull/4786) in [tox-dev/tox](https://github.com/tox-dev/tox)
-6. 🗣 Commented on [#1234](https://github.com/tox-dev/filelock/pull/1234#issuecomment-7861296279) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. ❌ Closed PR [#1234](https://github.com/tox-dev/filelock/pull/1234) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. 🔒 Closed issue [#2733](https://github.com/tox-dev/turbohtml/issues/2733) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-9. 🔒 Closed issue [#2727](https://github.com/tox-dev/turbohtml/issues/2727) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-10. 🔒 Closed issue [#2713](https://github.com/tox-dev/turbohtml/issues/2713) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#4787](https://github.com/tox-dev/tox/pull/4787) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Labeled issue [#2825](https://github.com/tox-dev/turbohtml/issues/2825) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ❗ Opened issue [#2825](https://github.com/tox-dev/turbohtml/issues/2825) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#4786](https://github.com/tox-dev/tox/pull/4786) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🗣 Commented on [#1234](https://github.com/tox-dev/filelock/pull/1234#issuecomment-7861296279) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ❌ Closed PR [#1234](https://github.com/tox-dev/filelock/pull/1234) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🔒 Closed issue [#2733](https://github.com/tox-dev/turbohtml/issues/2733) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2727](https://github.com/tox-dev/turbohtml/issues/2727) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2713](https://github.com/tox-dev/turbohtml/issues/2713) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
