@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled issue [#2758](https://github.com/tox-dev/turbohtml/issues/2758) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❗ Opened issue [#2758](https://github.com/tox-dev/turbohtml/issues/2758) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❗ Opened issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled issue [#2756](https://github.com/tox-dev/turbohtml/issues/2756) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❗ Opened issue [#2756](https://github.com/tox-dev/turbohtml/issues/2756) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled issue [#2755](https://github.com/tox-dev/turbohtml/issues/2755) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❗ Opened issue [#2755](https://github.com/tox-dev/turbohtml/issues/2755) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled issue [#2754](https://github.com/tox-dev/turbohtml/issues/2754) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❗ Opened issue [#2754](https://github.com/tox-dev/turbohtml/issues/2754) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. ℹ️ Labeled PR [#59](https://github.com/tox-dev/python-sbom/pull/59) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+2. 💪 Opened PR [#59](https://github.com/tox-dev/python-sbom/pull/59) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+3. ℹ️ Labeled issue [#2758](https://github.com/tox-dev/turbohtml/issues/2758) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ❗ Opened issue [#2758](https://github.com/tox-dev/turbohtml/issues/2758) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. ℹ️ Labeled issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ❗ Opened issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled issue [#2756](https://github.com/tox-dev/turbohtml/issues/2756) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. ❗ Opened issue [#2756](https://github.com/tox-dev/turbohtml/issues/2756) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. ℹ️ Labeled issue [#2755](https://github.com/tox-dev/turbohtml/issues/2755) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+10. ❗ Opened issue [#2755](https://github.com/tox-dev/turbohtml/issues/2755) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
