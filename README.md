@@ -37,23 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#4783](https://github.com/tox-dev/tox/pull/4783) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🔒 Closed issue [#4780](https://github.com/tox-dev/tox/issues/4780) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🔒 Closed issue [#4775](https://github.com/tox-dev/tox/issues/4775) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#4779](https://github.com/tox-dev/tox/pull/4779) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#1227](https://github.com/tox-dev/filelock/pull/1227) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#1230](https://github.com/tox-dev/filelock/pull/1230) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#1231](https://github.com/tox-dev/filelock/pull/1231) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🎉 Merged PR [#401](https://github.com/tox-dev/pyproject-api/pull/401) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. 🎉 Merged PR [#480](https://github.com/tox-dev/tox-uv/pull/480) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. 🎉 Merged PR [#785](https://github.com/tox-dev/platformdirs/pull/785) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-
+1. ℹ️ Labeled issue [#2758](https://github.com/tox-dev/turbohtml/issues/2758) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. ❗ Opened issue [#2758](https://github.com/tox-dev/turbohtml/issues/2758) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. ℹ️ Labeled issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ❗ Opened issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. ℹ️ Labeled issue [#2756](https://github.com/tox-dev/turbohtml/issues/2756) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ❗ Opened issue [#2756](https://github.com/tox-dev/turbohtml/issues/2756) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled issue [#2755](https://github.com/tox-dev/turbohtml/issues/2755) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. ❗ Opened issue [#2755](https://github.com/tox-dev/turbohtml/issues/2755) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. ℹ️ Labeled issue [#2754](https://github.com/tox-dev/turbohtml/issues/2754) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+10. ❗ Opened issue [#2754](https://github.com/tox-dev/turbohtml/issues/2754) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
