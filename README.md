@@ -37,27 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#3846](https://github.com/pypa/virtualenv/pull/3846) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#3845](https://github.com/pypa/virtualenv/pull/3845) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#2826](https://github.com/tox-dev/turbohtml/pull/2826) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2826](https://github.com/tox-dev/turbohtml/pull/2826) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#2826](https://github.com/tox-dev/turbohtml/pull/2826) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#2826](https://github.com/tox-dev/turbohtml/pull/2826) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#4789](https://github.com/tox-dev/tox/pull/4789) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#486](https://github.com/tox-dev/tox-uv/pull/486) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#187](https://github.com/tox-dev/xml-fmt/pull/187) in
-   [tox-dev/xml-fmt](https://github.com/tox-dev/xml-fmt)
-1. ℹ️ Labeled PR [#485](https://github.com/tox-dev/tox-uv/pull/485) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-
+1. ℹ️ Labeled PR [#4792](https://github.com/tox-dev/tox/pull/4792) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. ℹ️ Labeled PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. ℹ️ Labeled PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. ℹ️ Labeled PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. ℹ️ Labeled PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. 💪 Opened PR [#4791](https://github.com/tox-dev/tox/pull/4791) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#407](https://github.com/tox-dev/pyproject-api/pull/407) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+10. ℹ️ Labeled PR [#407](https://github.com/tox-dev/pyproject-api/pull/407) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
