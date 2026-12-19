@@ -37,20 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2796](https://github.com/pypa/pipx/pull/2796) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2800](https://github.com/pypa/pipx/pull/2800) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2799](https://github.com/pypa/pipx/pull/2799) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2798](https://github.com/pypa/pipx/pull/2798) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2797](https://github.com/pypa/pipx/pull/2797) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2795](https://github.com/pypa/pipx/pull/2795) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#487](https://github.com/tox-dev/tox-uv/pull/487) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#4793](https://github.com/tox-dev/tox/pull/4793) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4793](https://github.com/tox-dev/tox/pull/4793) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#438](https://github.com/tox-dev/sphinx-argparse-cli/pull/438) in
-   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-
+1. ℹ️ Labeled PR [#321](https://github.com/tox-dev/python-discovery/pull/321) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+2. ℹ️ Labeled PR [#321](https://github.com/tox-dev/python-discovery/pull/321) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+3. ℹ️ Reopened PR [#2907](https://github.com/tox-dev/turbohtml/pull/2907) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ❌ Closed PR [#2907](https://github.com/tox-dev/turbohtml/pull/2907) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. ℹ️ Labeled PR [#1235](https://github.com/tox-dev/filelock/pull/1235) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. ℹ️ Labeled PR [#2881](https://github.com/tox-dev/turbohtml/pull/2881) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. ℹ️ Labeled PR [#2796](https://github.com/pypa/pipx/pull/2796) in [pypa/pipx](https://github.com/pypa/pipx)
+8. ℹ️ Labeled PR [#2800](https://github.com/pypa/pipx/pull/2800) in [pypa/pipx](https://github.com/pypa/pipx)
+9. ℹ️ Labeled PR [#2799](https://github.com/pypa/pipx/pull/2799) in [pypa/pipx](https://github.com/pypa/pipx)
+10. ℹ️ Labeled PR [#2798](https://github.com/pypa/pipx/pull/2798) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
