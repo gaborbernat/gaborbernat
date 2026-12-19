@@ -37,22 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#487](https://github.com/tox-dev/tox-uv/pull/487) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#4793](https://github.com/tox-dev/tox/pull/4793) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4793](https://github.com/tox-dev/tox/pull/4793) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#438](https://github.com/tox-dev/sphinx-argparse-cli/pull/438) in
-   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-1. ℹ️ Labeled PR [#436](https://github.com/tox-dev/sphinx-argparse-cli/pull/436) in
-   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-1. ℹ️ Labeled PR [#437](https://github.com/tox-dev/sphinx-argparse-cli/pull/437) in
-   [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-1. ℹ️ Labeled PR [#2793](https://github.com/pypa/pipx/pull/2793) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🎉 Merged PR [#2794](https://github.com/pypa/pipx/pull/2794) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2794](https://github.com/pypa/pipx/pull/2794) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 💪 Opened PR [#2794](https://github.com/pypa/pipx/pull/2794) in [pypa/pipx](https://github.com/pypa/pipx)
-
+1. ℹ️ Labeled PR [#2796](https://github.com/pypa/pipx/pull/2796) in [pypa/pipx](https://github.com/pypa/pipx)
+2. ℹ️ Labeled PR [#2800](https://github.com/pypa/pipx/pull/2800) in [pypa/pipx](https://github.com/pypa/pipx)
+3. ℹ️ Labeled PR [#2799](https://github.com/pypa/pipx/pull/2799) in [pypa/pipx](https://github.com/pypa/pipx)
+4. ℹ️ Labeled PR [#2798](https://github.com/pypa/pipx/pull/2798) in [pypa/pipx](https://github.com/pypa/pipx)
+5. ℹ️ Labeled PR [#2797](https://github.com/pypa/pipx/pull/2797) in [pypa/pipx](https://github.com/pypa/pipx)
+6. ℹ️ Labeled PR [#2795](https://github.com/pypa/pipx/pull/2795) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#487](https://github.com/tox-dev/tox-uv/pull/487) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+8. ℹ️ Labeled PR [#4793](https://github.com/tox-dev/tox/pull/4793) in [tox-dev/tox](https://github.com/tox-dev/tox)
+9. ℹ️ Labeled PR [#4793](https://github.com/tox-dev/tox/pull/4793) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. ℹ️ Labeled PR [#438](https://github.com/tox-dev/sphinx-argparse-cli/pull/438) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
