@@ -37,16 +37,23 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. 🎉 Merged PR [#4783](https://github.com/tox-dev/tox/pull/4783) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. 🔒 Closed issue [#4780](https://github.com/tox-dev/tox/issues/4780) in [tox-dev/tox](https://github.com/tox-dev/tox)
-3. 🔒 Closed issue [#4775](https://github.com/tox-dev/tox/issues/4775) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. 🎉 Merged PR [#4779](https://github.com/tox-dev/tox/pull/4779) in [tox-dev/tox](https://github.com/tox-dev/tox)
-5. 🎉 Merged PR [#1227](https://github.com/tox-dev/filelock/pull/1227) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-6. 🎉 Merged PR [#1230](https://github.com/tox-dev/filelock/pull/1230) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. 🎉 Merged PR [#1231](https://github.com/tox-dev/filelock/pull/1231) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. 🎉 Merged PR [#401](https://github.com/tox-dev/pyproject-api/pull/401) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-9. 🎉 Merged PR [#480](https://github.com/tox-dev/tox-uv/pull/480) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-10. 🎉 Merged PR [#785](https://github.com/tox-dev/platformdirs/pull/785) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+1. 🔒 Closed issue [#4780](https://github.com/tox-dev/tox/issues/4780) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🔒 Closed issue [#4775](https://github.com/tox-dev/tox/issues/4775) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#4779](https://github.com/tox-dev/tox/pull/4779) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#1227](https://github.com/tox-dev/filelock/pull/1227) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#1230](https://github.com/tox-dev/filelock/pull/1230) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#1231](https://github.com/tox-dev/filelock/pull/1231) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🎉 Merged PR [#401](https://github.com/tox-dev/pyproject-api/pull/401) in
+   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. 🎉 Merged PR [#480](https://github.com/tox-dev/tox-uv/pull/480) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+1. 🎉 Merged PR [#785](https://github.com/tox-dev/platformdirs/pull/785) in
+   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
