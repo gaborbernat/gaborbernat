@@ -37,13 +37,10 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#1237](https://github.com/tox-dev/filelock/pull/1237) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#4796](https://github.com/tox-dev/tox/pull/4796) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4796](https://github.com/tox-dev/tox/pull/4796) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4796](https://github.com/tox-dev/tox/pull/4796) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#408](https://github.com/tox-dev/pyproject-api/pull/408) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+2. ℹ️ Labeled PR [#1238](https://github.com/tox-dev/filelock/pull/1238) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+3. ℹ️ Labeled PR [#488](https://github.com/tox-dev/tox-uv/pull/488) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+4. ℹ️ Labeled PR [#488](https://github.com/tox-dev/tox-uv/pull/488) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
