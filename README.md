@@ -37,21 +37,14 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#3847](https://github.com/pypa/virtualenv/pull/3847) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#4799](https://github.com/tox-dev/tox/pull/4799) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4798](https://github.com/tox-dev/tox/pull/4798) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4797](https://github.com/tox-dev/tox/pull/4797) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#408](https://github.com/tox-dev/pyproject-api/pull/408) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. ℹ️ Labeled PR [#1238](https://github.com/tox-dev/filelock/pull/1238) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#488](https://github.com/tox-dev/tox-uv/pull/488) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-1. ℹ️ Labeled PR [#488](https://github.com/tox-dev/tox-uv/pull/488) in
-   [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
-
+1. ℹ️ Labeled PR [#3847](https://github.com/pypa/virtualenv/pull/3847) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. ℹ️ Labeled PR [#4799](https://github.com/tox-dev/tox/pull/4799) in [tox-dev/tox](https://github.com/tox-dev/tox)
+3. ℹ️ Labeled PR [#4798](https://github.com/tox-dev/tox/pull/4798) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#4797](https://github.com/tox-dev/tox/pull/4797) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. ℹ️ Labeled PR [#408](https://github.com/tox-dev/pyproject-api/pull/408) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+6. ℹ️ Labeled PR [#1238](https://github.com/tox-dev/filelock/pull/1238) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+7. ℹ️ Labeled PR [#488](https://github.com/tox-dev/tox-uv/pull/488) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
+8. ℹ️ Labeled PR [#488](https://github.com/tox-dev/tox-uv/pull/488) in [tox-dev/tox-uv](https://github.com/tox-dev/tox-uv)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
