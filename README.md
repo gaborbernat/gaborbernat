@@ -37,13 +37,9 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
 1. ℹ️ Labeled PR [#4807](https://github.com/tox-dev/tox/pull/4807) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#3848](https://github.com/pypa/virtualenv/pull/3848) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#591](https://github.com/tox-dev/toml-fmt/pull/591) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-
+2. ℹ️ Labeled PR [#3848](https://github.com/pypa/virtualenv/pull/3848) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. ℹ️ Labeled PR [#591](https://github.com/tox-dev/toml-fmt/pull/591) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
