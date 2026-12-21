@@ -37,14 +37,11 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2802](https://github.com/pypa/pipx/pull/2802) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#4807](https://github.com/tox-dev/tox/pull/4807) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#3848](https://github.com/pypa/virtualenv/pull/3848) in
-   [pypa/virtualenv](https://github.com/pypa/virtualenv)
-1. ℹ️ Labeled PR [#591](https://github.com/tox-dev/toml-fmt/pull/591) in
-   [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
-
+1. ℹ️ Labeled PR [#4808](https://github.com/tox-dev/tox/pull/4808) in [tox-dev/tox](https://github.com/tox-dev/tox)
+2. ℹ️ Labeled PR [#2802](https://github.com/pypa/pipx/pull/2802) in [pypa/pipx](https://github.com/pypa/pipx)
+3. ℹ️ Labeled PR [#4807](https://github.com/tox-dev/tox/pull/4807) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#3848](https://github.com/pypa/virtualenv/pull/3848) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+5. ℹ️ Labeled PR [#591](https://github.com/tox-dev/toml-fmt/pull/591) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
