@@ -37,16 +37,14 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#410](https://github.com/tox-dev/pyproject-api/pull/410) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. ℹ️ Labeled PR [#409](https://github.com/tox-dev/pyproject-api/pull/409) in
-   [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-1. ℹ️ Labeled PR [#4806](https://github.com/tox-dev/tox/pull/4806) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4806](https://github.com/tox-dev/tox/pull/4806) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4805](https://github.com/tox-dev/tox/pull/4805) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4805](https://github.com/tox-dev/tox/pull/4805) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Labeled PR [#3848](https://github.com/pypa/virtualenv/pull/3848) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. ℹ️ Labeled PR [#591](https://github.com/tox-dev/toml-fmt/pull/591) in [tox-dev/toml-fmt](https://github.com/tox-dev/toml-fmt)
+3. ℹ️ Labeled PR [#410](https://github.com/tox-dev/pyproject-api/pull/410) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+4. ℹ️ Labeled PR [#409](https://github.com/tox-dev/pyproject-api/pull/409) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+5. ℹ️ Labeled PR [#4806](https://github.com/tox-dev/tox/pull/4806) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. ℹ️ Labeled PR [#4806](https://github.com/tox-dev/tox/pull/4806) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. ℹ️ Labeled PR [#4805](https://github.com/tox-dev/tox/pull/4805) in [tox-dev/tox](https://github.com/tox-dev/tox)
+8. ℹ️ Labeled PR [#4805](https://github.com/tox-dev/tox/pull/4805) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
