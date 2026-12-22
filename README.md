@@ -37,23 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#2806](https://github.com/pypa/pipx/pull/2806) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#333](https://github.com/pytest-dev/pytest-print/pull/333) in
-   [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
-1. ℹ️ Labeled PR [#1241](https://github.com/tox-dev/filelock/pull/1241) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#4810](https://github.com/tox-dev/tox/pull/4810) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 💪 Opened PR [#4810](https://github.com/tox-dev/tox/pull/4810) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#97](https://github.com/tox-dev/github-workflows/pull/97) in
-   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-1. ℹ️ Labeled PR [#97](https://github.com/tox-dev/github-workflows/pull/97) in
-   [tox-dev/github-workflows](https://github.com/tox-dev/github-workflows)
-1. ℹ️ Labeled PR [#2804](https://github.com/pypa/pipx/pull/2804) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#1240](https://github.com/tox-dev/filelock/pull/1240) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#4808](https://github.com/tox-dev/tox/pull/4808) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. 🗣 Commented on [#55](https://github.com/tox-dev/python-sbom/pull/55#issuecomment-7933128559) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+2. 🎉 Merged PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+3. ℹ️ Labeled PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+4. 💪 Opened PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+5. ℹ️ Labeled PR [#1242](https://github.com/tox-dev/filelock/pull/1242) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+6. ℹ️ Labeled PR [#2806](https://github.com/pypa/pipx/pull/2806) in [pypa/pipx](https://github.com/pypa/pipx)
+7. ℹ️ Labeled PR [#333](https://github.com/pytest-dev/pytest-print/pull/333) in [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
+8. ℹ️ Labeled PR [#1241](https://github.com/tox-dev/filelock/pull/1241) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+9. ℹ️ Labeled PR [#4810](https://github.com/tox-dev/tox/pull/4810) in [tox-dev/tox](https://github.com/tox-dev/tox)
+10. 💪 Opened PR [#4810](https://github.com/tox-dev/tox/pull/4810) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
