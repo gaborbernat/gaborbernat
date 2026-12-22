@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🔒 Closed issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#2860](https://github.com/tox-dev/turbohtml/pull/2860) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#795](https://github.com/tox-dev/platformdirs/pull/795) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ℹ️ Labeled PR [#793](https://github.com/tox-dev/platformdirs/pull/793) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ℹ️ Labeled PR [#794](https://github.com/tox-dev/platformdirs/pull/794) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. ℹ️ Labeled PR [#792](https://github.com/tox-dev/platformdirs/pull/792) in
-   [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-1. 🎉 Merged PR [#2957](https://github.com/tox-dev/turbohtml/pull/2957) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🔒 Closed issue [#2652](https://github.com/tox-dev/turbohtml/issues/2652) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#3077](https://github.com/tox-dev/turbohtml/pull/3077) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🔒 Closed issue [#2823](https://github.com/tox-dev/turbohtml/issues/2823) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. 🎉 Merged PR [#2955](https://github.com/tox-dev/turbohtml/pull/2955) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. 🔒 Closed issue [#2650](https://github.com/tox-dev/turbohtml/issues/2650) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. ℹ️ Labeled PR [#4812](https://github.com/tox-dev/tox/pull/4812) in [tox-dev/tox](https://github.com/tox-dev/tox)
+4. ℹ️ Labeled PR [#221](https://github.com/gaborbernat/simplint/pull/221) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+5. ℹ️ Labeled PR [#221](https://github.com/gaborbernat/simplint/pull/221) in [gaborbernat/simplint](https://github.com/gaborbernat/simplint)
+6. 🔒 Closed issue [#2757](https://github.com/tox-dev/turbohtml/issues/2757) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+7. 🎉 Merged PR [#2860](https://github.com/tox-dev/turbohtml/pull/2860) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. ℹ️ Labeled PR [#795](https://github.com/tox-dev/platformdirs/pull/795) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+9. ℹ️ Labeled PR [#793](https://github.com/tox-dev/platformdirs/pull/793) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+10. ℹ️ Labeled PR [#794](https://github.com/tox-dev/platformdirs/pull/794) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
