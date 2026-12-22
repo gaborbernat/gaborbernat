@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🗣 Commented on [#55](https://github.com/tox-dev/python-sbom/pull/55#issuecomment-7933128559) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 🎉 Merged PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. 💪 Opened PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in
-   [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
-1. ℹ️ Labeled PR [#1242](https://github.com/tox-dev/filelock/pull/1242) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#2806](https://github.com/pypa/pipx/pull/2806) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#333](https://github.com/pytest-dev/pytest-print/pull/333) in
-   [pytest-dev/pytest-print](https://github.com/pytest-dev/pytest-print)
-1. ℹ️ Labeled PR [#1241](https://github.com/tox-dev/filelock/pull/1241) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. ℹ️ Labeled PR [#4810](https://github.com/tox-dev/tox/pull/4810) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 💪 Opened PR [#4810](https://github.com/tox-dev/tox/pull/4810) in [tox-dev/tox](https://github.com/tox-dev/tox)
-
+1. ℹ️ Unlabeled PR [#3079](https://github.com/tox-dev/turbohtml/pull/3079) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. ℹ️ Labeled PR [#3079](https://github.com/tox-dev/turbohtml/pull/3079) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. ℹ️ Unlabeled PR [#2958](https://github.com/tox-dev/turbohtml/pull/2958) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ℹ️ Unlabeled PR [#3055](https://github.com/tox-dev/turbohtml/pull/3055) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. 🗣 Commented on [#55](https://github.com/tox-dev/python-sbom/pull/55#issuecomment-7933128559) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+6. 🎉 Merged PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+7. ℹ️ Labeled PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+8. 💪 Opened PR [#60](https://github.com/tox-dev/python-sbom/pull/60) in [tox-dev/python-sbom](https://github.com/tox-dev/python-sbom)
+9. ℹ️ Labeled PR [#1242](https://github.com/tox-dev/filelock/pull/1242) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. ℹ️ Labeled PR [#2806](https://github.com/pypa/pipx/pull/2806) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
