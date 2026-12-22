@@ -37,16 +37,27 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Unlabeled PR [#2976](https://github.com/tox-dev/turbohtml/pull/2976) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-2. ℹ️ Unlabeled PR [#2836](https://github.com/tox-dev/turbohtml/pull/2836) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-3. ℹ️ Labeled PR [#4811](https://github.com/tox-dev/tox/pull/4811) in [tox-dev/tox](https://github.com/tox-dev/tox)
-4. ℹ️ Unlabeled PR [#2844](https://github.com/tox-dev/turbohtml/pull/2844) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-5. ℹ️ Unlabeled PR [#2838](https://github.com/tox-dev/turbohtml/pull/2838) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-6. ℹ️ Unlabeled PR [#2831](https://github.com/tox-dev/turbohtml/pull/2831) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. ℹ️ Unlabeled PR [#3079](https://github.com/tox-dev/turbohtml/pull/3079) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-8. ℹ️ Labeled PR [#3079](https://github.com/tox-dev/turbohtml/pull/3079) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-9. ℹ️ Unlabeled PR [#2958](https://github.com/tox-dev/turbohtml/pull/2958) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-10. ℹ️ Unlabeled PR [#3055](https://github.com/tox-dev/turbohtml/pull/3055) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
+1. ℹ️ Unlabeled PR [#2976](https://github.com/tox-dev/turbohtml/pull/2976) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#2836](https://github.com/tox-dev/turbohtml/pull/2836) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#4811](https://github.com/tox-dev/tox/pull/4811) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. ℹ️ Unlabeled PR [#2844](https://github.com/tox-dev/turbohtml/pull/2844) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#2838](https://github.com/tox-dev/turbohtml/pull/2838) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#2831](https://github.com/tox-dev/turbohtml/pull/2831) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#3079](https://github.com/tox-dev/turbohtml/pull/3079) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#3079](https://github.com/tox-dev/turbohtml/pull/3079) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#2958](https://github.com/tox-dev/turbohtml/pull/2958) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Unlabeled PR [#3055](https://github.com/tox-dev/turbohtml/pull/3055) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
