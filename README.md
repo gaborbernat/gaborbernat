@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2957](https://github.com/tox-dev/turbohtml/pull/2957) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-2. 🔒 Closed issue [#2652](https://github.com/tox-dev/turbohtml/issues/2652) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-3. 🎉 Merged PR [#3077](https://github.com/tox-dev/turbohtml/pull/3077) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-4. 🔒 Closed issue [#2823](https://github.com/tox-dev/turbohtml/issues/2823) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-5. 🎉 Merged PR [#3076](https://github.com/tox-dev/turbohtml/pull/3076) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-6. 🔒 Closed issue [#2822](https://github.com/tox-dev/turbohtml/issues/2822) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. 🎉 Merged PR [#3072](https://github.com/tox-dev/turbohtml/pull/3072) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-8. 🔒 Closed issue [#2815](https://github.com/tox-dev/turbohtml/issues/2815) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-9. 🎉 Merged PR [#3069](https://github.com/tox-dev/turbohtml/pull/3069) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-10. 🔒 Closed issue [#2807](https://github.com/tox-dev/turbohtml/issues/2807) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
+1. 🎉 Merged PR [#2957](https://github.com/tox-dev/turbohtml/pull/2957) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2652](https://github.com/tox-dev/turbohtml/issues/2652) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#3077](https://github.com/tox-dev/turbohtml/pull/3077) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2823](https://github.com/tox-dev/turbohtml/issues/2823) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#3076](https://github.com/tox-dev/turbohtml/pull/3076) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2822](https://github.com/tox-dev/turbohtml/issues/2822) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#3072](https://github.com/tox-dev/turbohtml/pull/3072) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2815](https://github.com/tox-dev/turbohtml/issues/2815) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#3069](https://github.com/tox-dev/turbohtml/pull/3069) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🔒 Closed issue [#2807](https://github.com/tox-dev/turbohtml/issues/2807) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
