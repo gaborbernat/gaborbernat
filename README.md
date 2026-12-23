@@ -37,16 +37,28 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3177](https://github.com/tox-dev/turbohtml/pull/3177) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-2. 💪 Opened PR [#3177](https://github.com/tox-dev/turbohtml/pull/3177) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-3. ℹ️ Labeled PR [#3177](https://github.com/tox-dev/turbohtml/pull/3177) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-4. 🎉 Merged PR [#3176](https://github.com/tox-dev/turbohtml/pull/3176) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-5. ℹ️ Labeled PR [#3176](https://github.com/tox-dev/turbohtml/pull/3176) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-6. 💪 Opened PR [#3176](https://github.com/tox-dev/turbohtml/pull/3176) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-7. 🎉 Merged PR [#330](https://github.com/tox-dev/python-discovery/pull/330) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-8. 🔒 Closed issue [#329](https://github.com/tox-dev/python-discovery/issues/329) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
-9. 🎉 Merged PR [#67](https://github.com/gaborbernat/ha-route-timeline/pull/67) in [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
-10. 🗣 Commented on [#264](https://github.com/githubevents/open-source-friday/issues/264#issuecomment-8000069802) in [githubevents/open-source-friday](https://github.com/githubevents/open-source-friday)
+
+1. 🎉 Merged PR [#3177](https://github.com/tox-dev/turbohtml/pull/3177) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 💪 Opened PR [#3177](https://github.com/tox-dev/turbohtml/pull/3177) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#3177](https://github.com/tox-dev/turbohtml/pull/3177) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#3176](https://github.com/tox-dev/turbohtml/pull/3176) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. ℹ️ Labeled PR [#3176](https://github.com/tox-dev/turbohtml/pull/3176) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 💪 Opened PR [#3176](https://github.com/tox-dev/turbohtml/pull/3176) in
+   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+1. 🎉 Merged PR [#330](https://github.com/tox-dev/python-discovery/pull/330) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🔒 Closed issue [#329](https://github.com/tox-dev/python-discovery/issues/329) in
+   [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+1. 🎉 Merged PR [#67](https://github.com/gaborbernat/ha-route-timeline/pull/67) in
+   [gaborbernat/ha-route-timeline](https://github.com/gaborbernat/ha-route-timeline)
+1. 🗣 Commented on [#264](https://github.com/githubevents/open-source-friday/issues/264#issuecomment-8000069802) in
+   [githubevents/open-source-friday](https://github.com/githubevents/open-source-friday)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
