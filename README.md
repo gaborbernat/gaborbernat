@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. ℹ️ Labeled PR [#4831](https://github.com/tox-dev/tox/pull/4831) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Labeled PR [#4819](https://github.com/tox-dev/tox/pull/4819) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ℹ️ Unlabeled PR [#4819](https://github.com/tox-dev/tox/pull/4819) in [tox-dev/tox](https://github.com/tox-dev/tox)
-1. 🎉 Merged PR [#3342](https://github.com/tox-dev/turbohtml/pull/3342) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3342](https://github.com/tox-dev/turbohtml/pull/3342) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#3341](https://github.com/tox-dev/turbohtml/pull/3341) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3341](https://github.com/tox-dev/turbohtml/pull/3341) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🗣 Commented on [#4800](https://github.com/tox-dev/tox/pull/4800#issuecomment-8288298146) in
-   [tox-dev/tox](https://github.com/tox-dev/tox)
-1. ❌ Closed PR [#1263](https://github.com/tox-dev/filelock/pull/1263) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🗣 Commented on [#1263](https://github.com/tox-dev/filelock/pull/1263#issuecomment-8288143987) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+1. 🎉 Merged PR [#3343](https://github.com/tox-dev/turbohtml/pull/3343) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. ℹ️ Labeled PR [#3343](https://github.com/tox-dev/turbohtml/pull/3343) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. 💪 Opened PR [#3343](https://github.com/tox-dev/turbohtml/pull/3343) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ℹ️ Labeled PR [#4831](https://github.com/tox-dev/tox/pull/4831) in [tox-dev/tox](https://github.com/tox-dev/tox)
+5. ℹ️ Labeled PR [#4819](https://github.com/tox-dev/tox/pull/4819) in [tox-dev/tox](https://github.com/tox-dev/tox)
+6. ℹ️ Unlabeled PR [#4819](https://github.com/tox-dev/tox/pull/4819) in [tox-dev/tox](https://github.com/tox-dev/tox)
+7. 🎉 Merged PR [#3342](https://github.com/tox-dev/turbohtml/pull/3342) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+8. 💪 Opened PR [#3342](https://github.com/tox-dev/turbohtml/pull/3342) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+9. 🎉 Merged PR [#3341](https://github.com/tox-dev/turbohtml/pull/3341) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+10. 💪 Opened PR [#3341](https://github.com/tox-dev/turbohtml/pull/3341) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
