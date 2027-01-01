@@ -37,28 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#3338](https://github.com/tox-dev/turbohtml/pull/3338) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#3338](https://github.com/tox-dev/turbohtml/pull/3338) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3338](https://github.com/tox-dev/turbohtml/pull/3338) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#3337](https://github.com/tox-dev/turbohtml/pull/3337) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#3337](https://github.com/tox-dev/turbohtml/pull/3337) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3337](https://github.com/tox-dev/turbohtml/pull/3337) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#3336](https://github.com/tox-dev/turbohtml/pull/3336) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3336](https://github.com/tox-dev/turbohtml/pull/3336) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 🎉 Merged PR [#3335](https://github.com/tox-dev/turbohtml/pull/3335) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3335](https://github.com/tox-dev/turbohtml/pull/3335) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-
+1. ❌ Closed PR [#332](https://github.com/tox-dev/python-discovery/pull/332) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+2. 🗣 Commented on [#332](https://github.com/tox-dev/python-discovery/pull/332#issuecomment-8287790926) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+3. ❌ Closed PR [#337](https://github.com/tox-dev/python-discovery/pull/337) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+4. 🗣 Commented on [#337](https://github.com/tox-dev/python-discovery/pull/337#issuecomment-8287789601) in [tox-dev/python-discovery](https://github.com/tox-dev/python-discovery)
+5. ❌ Closed PR [#409](https://github.com/tox-dev/pyproject-api/pull/409) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+6. 🗣 Commented on [#409](https://github.com/tox-dev/pyproject-api/pull/409#issuecomment-8287788246) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+7. ❌ Closed PR [#410](https://github.com/tox-dev/pyproject-api/pull/410) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+8. 🗣 Commented on [#410](https://github.com/tox-dev/pyproject-api/pull/410#issuecomment-8287786829) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+9. ❌ Closed PR [#411](https://github.com/tox-dev/pyproject-api/pull/411) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+10. 🗣 Commented on [#411](https://github.com/tox-dev/pyproject-api/pull/411#issuecomment-8287785359) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
