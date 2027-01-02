@@ -37,25 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#3344](https://github.com/tox-dev/turbohtml/pull/3344) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ℹ️ Labeled PR [#3344](https://github.com/tox-dev/turbohtml/pull/3344) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. 💪 Opened PR [#3344](https://github.com/tox-dev/turbohtml/pull/3344) in
-   [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
-1. ❌ Closed PR [#2859](https://github.com/pypa/pipx/pull/2859) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🗣 Commented on [#2859](https://github.com/pypa/pipx/pull/2859#issuecomment-8298324343) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#378](https://github.com/tox-dev/tox-gh/pull/378) in
-   [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
-1. ❌ Closed PR [#2826](https://github.com/pypa/pipx/pull/2826) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🗣 Commented on [#2826](https://github.com/pypa/pipx/pull/2826#issuecomment-8297932837) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. ❌ Closed PR [#2820](https://github.com/pypa/pipx/pull/2820) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🗣 Commented on [#2820](https://github.com/pypa/pipx/pull/2820#issuecomment-8297766293) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-
+1. 🎉 Merged PR [#3345](https://github.com/tox-dev/turbohtml/pull/3345) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+2. 💪 Opened PR [#3345](https://github.com/tox-dev/turbohtml/pull/3345) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+3. 🎉 Merged PR [#3344](https://github.com/tox-dev/turbohtml/pull/3344) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+4. ℹ️ Labeled PR [#3344](https://github.com/tox-dev/turbohtml/pull/3344) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+5. 💪 Opened PR [#3344](https://github.com/tox-dev/turbohtml/pull/3344) in [tox-dev/turbohtml](https://github.com/tox-dev/turbohtml)
+6. ❌ Closed PR [#2859](https://github.com/pypa/pipx/pull/2859) in [pypa/pipx](https://github.com/pypa/pipx)
+7. 🗣 Commented on [#2859](https://github.com/pypa/pipx/pull/2859#issuecomment-8298324343) in [pypa/pipx](https://github.com/pypa/pipx)
+8. ℹ️ Labeled PR [#378](https://github.com/tox-dev/tox-gh/pull/378) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+9. ❌ Closed PR [#2826](https://github.com/pypa/pipx/pull/2826) in [pypa/pipx](https://github.com/pypa/pipx)
+10. 🗣 Commented on [#2826](https://github.com/pypa/pipx/pull/2826#issuecomment-8297932837) in [pypa/pipx](https://github.com/pypa/pipx)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
