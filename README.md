@@ -37,16 +37,26 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+
 1. ❌ Closed PR [#2820](https://github.com/pypa/pipx/pull/2820) in [pypa/pipx](https://github.com/pypa/pipx)
-2. 🗣 Commented on [#2820](https://github.com/pypa/pipx/pull/2820#issuecomment-8297766293) in [pypa/pipx](https://github.com/pypa/pipx)
-3. ℹ️ Labeled PR [#2846](https://github.com/pypa/pipx/pull/2846) in [pypa/pipx](https://github.com/pypa/pipx)
-4. ❌ Closed PR [#1269](https://github.com/tox-dev/filelock/pull/1269) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-5. 🗣 Commented on [#1269](https://github.com/tox-dev/filelock/pull/1269#issuecomment-8297420699) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-6. ℹ️ Labeled PR [#1270](https://github.com/tox-dev/filelock/pull/1270) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-7. 💪 Opened PR [#1270](https://github.com/tox-dev/filelock/pull/1270) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-8. ❌ Closed PR [#1262](https://github.com/tox-dev/filelock/pull/1262) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-9. 🗣 Commented on [#1262](https://github.com/tox-dev/filelock/pull/1262#issuecomment-8297292345) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-10. 🗣 Commented on [#349](https://github.com/tox-dev/devpi-process/pull/349#issuecomment-8297242431) in [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+1. 🗣 Commented on [#2820](https://github.com/pypa/pipx/pull/2820#issuecomment-8297766293) in
+   [pypa/pipx](https://github.com/pypa/pipx)
+1. ℹ️ Labeled PR [#2846](https://github.com/pypa/pipx/pull/2846) in [pypa/pipx](https://github.com/pypa/pipx)
+1. ❌ Closed PR [#1269](https://github.com/tox-dev/filelock/pull/1269) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🗣 Commented on [#1269](https://github.com/tox-dev/filelock/pull/1269#issuecomment-8297420699) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ℹ️ Labeled PR [#1270](https://github.com/tox-dev/filelock/pull/1270) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 💪 Opened PR [#1270](https://github.com/tox-dev/filelock/pull/1270) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. ❌ Closed PR [#1262](https://github.com/tox-dev/filelock/pull/1262) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🗣 Commented on [#1262](https://github.com/tox-dev/filelock/pull/1262#issuecomment-8297292345) in
+   [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🗣 Commented on [#349](https://github.com/tox-dev/devpi-process/pull/349#issuecomment-8297242431) in
+   [tox-dev/devpi-process](https://github.com/tox-dev/devpi-process)
+
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
