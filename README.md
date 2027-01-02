@@ -37,24 +37,16 @@ ______________________________________________________________________
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-
 1. ❌ Closed PR [#2859](https://github.com/pypa/pipx/pull/2859) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🗣 Commented on [#2859](https://github.com/pypa/pipx/pull/2859#issuecomment-8298324343) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#378](https://github.com/tox-dev/tox-gh/pull/378) in
-   [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
-1. ❌ Closed PR [#2826](https://github.com/pypa/pipx/pull/2826) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🗣 Commented on [#2826](https://github.com/pypa/pipx/pull/2826#issuecomment-8297932837) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. ❌ Closed PR [#2820](https://github.com/pypa/pipx/pull/2820) in [pypa/pipx](https://github.com/pypa/pipx)
-1. 🗣 Commented on [#2820](https://github.com/pypa/pipx/pull/2820#issuecomment-8297766293) in
-   [pypa/pipx](https://github.com/pypa/pipx)
-1. ℹ️ Labeled PR [#2846](https://github.com/pypa/pipx/pull/2846) in [pypa/pipx](https://github.com/pypa/pipx)
-1. ❌ Closed PR [#1269](https://github.com/tox-dev/filelock/pull/1269) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-1. 🗣 Commented on [#1269](https://github.com/tox-dev/filelock/pull/1269#issuecomment-8297420699) in
-   [tox-dev/filelock](https://github.com/tox-dev/filelock)
-
+2. 🗣 Commented on [#2859](https://github.com/pypa/pipx/pull/2859#issuecomment-8298324343) in [pypa/pipx](https://github.com/pypa/pipx)
+3. ℹ️ Labeled PR [#378](https://github.com/tox-dev/tox-gh/pull/378) in [tox-dev/tox-gh](https://github.com/tox-dev/tox-gh)
+4. ❌ Closed PR [#2826](https://github.com/pypa/pipx/pull/2826) in [pypa/pipx](https://github.com/pypa/pipx)
+5. 🗣 Commented on [#2826](https://github.com/pypa/pipx/pull/2826#issuecomment-8297932837) in [pypa/pipx](https://github.com/pypa/pipx)
+6. ❌ Closed PR [#2820](https://github.com/pypa/pipx/pull/2820) in [pypa/pipx](https://github.com/pypa/pipx)
+7. 🗣 Commented on [#2820](https://github.com/pypa/pipx/pull/2820#issuecomment-8297766293) in [pypa/pipx](https://github.com/pypa/pipx)
+8. ℹ️ Labeled PR [#2846](https://github.com/pypa/pipx/pull/2846) in [pypa/pipx](https://github.com/pypa/pipx)
+9. ❌ Closed PR [#1269](https://github.com/tox-dev/filelock/pull/1269) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+10. 🗣 Commented on [#1269](https://github.com/tox-dev/filelock/pull/1269#issuecomment-8297420699) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ______________________________________________________________________
